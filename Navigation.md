@@ -1,2 +1,0 @@
-Introduction
-Reservation management examples
