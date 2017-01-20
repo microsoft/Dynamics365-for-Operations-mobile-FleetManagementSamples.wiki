@@ -11,15 +11,17 @@ For brevity, we will refer to the mobile workspace metadata simply as _workspace
 
 ***
 
-## Landing-page
+## Landing page
 The landing page's default behavior is to simply display a list of the Pages contained in the mobile workspace.
 
-Customizing the landing page
-* [design](API-reference#design)
+### Design the landing page 
+Customize the layout and style of the landing page
+[design](API-reference#design)
 
 ## Pages
-The following APIs can be used with Pages
-* [hideNavigation](API-reference#hideNavigation)
+### Hiding a Page 
+Hide a Page so that it does not appear on the default landing page
+[hideNavigation](API-reference#hideNavigation)
 
 ## Actions
 ## Controls
