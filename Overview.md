@@ -31,7 +31,7 @@ This file contains many metadata descriptions for the pages, actions, controls a
 [View the file](/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/business_logic/FM.js)
 
 The business logic provides an extensibility layer to the mobile workspace to allow customizing:
-* [Metadata](../business-logic#metadata)
-* [Business data](../business-logic#business-data)
-* [Offline-first business behaviors](../business-logic#offline-first-business-behavior)
-* [Layout and style](../business-logic#layout-and-style)
+* [Metadata](/wiki/business-logic#metadata)
+* [Business data](/wiki/business-logic#business-data)
+* [Offline-first business behaviors](/wiki/business-logic#offline-first-business-behavior)
+* [Layout and style](/wiki/business-logic#layout-and-style)
