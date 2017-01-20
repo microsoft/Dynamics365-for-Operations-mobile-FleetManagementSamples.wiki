@@ -30,3 +30,9 @@ This file contains many metadata descriptions for the pages, actions, controls a
 
 ##Business logic file
 [View the file]()
+
+The business logic provides an extensibility layer to the mobile workspace to allow customizing:
+* Metadata
+* Business data
+* Layout and style 
+* Offline-first business behaviors
