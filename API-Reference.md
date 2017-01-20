@@ -1,3 +1,16 @@
+# Index
+* [metadataService]
+    * addLink
+    * configureAction
+        * sourcePage
+        * isIdempotent
+    * configureControl
+        * hidden
+        * <image> imageStyle
+        * <image upload> boundField
+    * hideNavigation
+    * configureWorkspace
+
 # metadataService
 ## addLink
 Adds a Navigation control to the specified Page. When a user clicks on the Navigation control they are navigated directly to the target page. If "show count" is enabled for the Navigation control, then the target page is loaded in the background immediately after the source page is loaded (assuming neither page is already cached). 
@@ -102,6 +115,15 @@ _example_
 [`metadataService.configureControl('All-Customers', 'FMCustomer_Image', { imageStyle: 'circular' });`](../blob/master/business_logic/FM.js#L329)
 ***
 ## configurePage
+## configureWorkspace (min-version 1.3.0)
+_arguments_
+
+* ([design](#design)) Design object 
+
+_example_
+
+[`metadataService.configureWorkspace({design: getReservationWorkspaceDesign()});`](../blob/master/business_logic/FM.js#L312)
+***
 ## findPage
 ## findControl
 ## findTask
@@ -128,14 +150,6 @@ _example_
 # control-specific
 ***
 # workspace-specific
-## configureWorkspace (min-version 1.3.0)
-_arguments_
-
-* ([design](#design)) Design object 
-
-_example_
-
-[`metadataService.configureWorkspace({design: getReservationWorkspaceDesign()});`](../blob/master/business_logic/FM.js#L312)
 ***
 # page-specific
 ***
