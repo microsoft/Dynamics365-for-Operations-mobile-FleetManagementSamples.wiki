@@ -19,7 +19,7 @@ Customizing the landing page
 
 ## Pages
 The following APIs can be used with Pages
-* [hideNavigation]
+* [hideNavigation](API-reference#hideNavigation)
 
 ## Actions
 ## Controls
