@@ -1,15 +1,15 @@
 # Index
-* [metadataService]
-    * addLink
-    * configureAction
-        * sourcePage
-        * isIdempotent
-    * configureControl
-        * hidden
-        * <image> imageStyle
-        * <image upload> boundField
-    * hideNavigation
-    * configureWorkspace
+* [metadataService](#metadataService)
+    * [addLink](#addLink)
+    * [configureAction](#configureAction)
+        * [sourcePage](#sourcePage)
+        * [isIdempotent](#isIdempotent)
+    * [configureControl](#configureControl)
+        * [hidden](#configureControl---hidden)
+        * [image : imageStyle](#configureControl---imageStyle)
+        * [image upload : boundField](#configureControl---boundField)
+    * [hideNavigation](#hideNavigation)
+    * [configureWorkspace](#configureWorkspace)
 
 # metadataService
 ## addLink
@@ -73,8 +73,12 @@ _example_
 
 [`metadataService.configureControl('All-Customers', 'FMCustomer_RecId', <behaviors to change>)`](../blob/master/business_logic/FM.js#L318)
 ***
-## configureControl <any control type> : hidden
+## configureControl : hidden
 Hides the specified control so that it does not appear.
+
+_controlType_
+
+any
 
 _arguments_
 
@@ -84,8 +88,12 @@ _example_
 
 [`metadataService.configureControl('All-Customers', 'FMCustomer_RecId', { hidden: true });`](../blob/master/business_logic/FM.js#L318)
 ***
-## configureControl <image> : imageStyle
+## configureControl : imageStyle
 Changes the style of image.
+
+_controlType_
+
+image
 
 _arguments_
 
@@ -97,12 +105,16 @@ _example_
 
 [`metadataService.configureControl('All-Customers', 'FMCustomer_Image', { imageStyle: 'circular' });`](../blob/master/business_logic/FM.js#L329)
 ***
-## configureControl <image upload> : boundField
+## configureControl : boundField
 Specifies the entity's field to bind the upload image to. The entity's field must be of type image.
 
 This behavior is specifically for offline scenarios. The image upload control does not have any binding information in metadata, so it must be set explicitly. This behavior specifies that the entity's (image) field should show data from the image to be uploaded.  
 
 For online scenarios, usually the image upload is processed immediately with the server, so the entity field will get the image data directly from the server rather than the offline cache.
+
+_controlType_
+
+fileUpload
 
 _arguments_
 
