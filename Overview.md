@@ -33,5 +33,5 @@ This file contains many metadata descriptions for the pages, actions, controls a
 The business logic provides an extensibility layer to the mobile workspace to allow customizing:
 * Metadata
 * Business data
-* Layout and style 
 * Offline-first business behaviors
+* Layout and style 
