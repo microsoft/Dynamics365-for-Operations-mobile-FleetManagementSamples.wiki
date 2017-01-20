@@ -5,11 +5,11 @@ This wiki is for API level documentation
 #Reservation management example files
 These files are provided for you to use as development examples.
 
-The [Operations metadata project](#operations-metadata-project) for Reservation Management contains new forms and other assets (which are for the "Fleet Management" mobile) which are necessary to use the Reservation Management mobile workspace.
+* The [Operations metadata project](#operations-metadata-project) for Reservation Management contains new forms and other assets (which are for the "Fleet Management" mobile) which are necessary to use the Reservation Management mobile workspace.
 
-The [Reservation management mobile workspace metadata file](#mobile-workspace-metadata) must be imported into the Operations instance before any mobile app connecting to that instance can use the mobile workspace.
+* The [Mobile workspace metadata](#mobile-workspace-metadata) must be imported into the Operations instance before any mobile app connecting to that instance can use the mobile workspace.
 
-The [Reservation management business logic file](#business-logic-file) contains many code examples for various capabilities that the mobile app provides.
+* The [Business logic file](#business-logic-file) contains many code examples for various capabilities that the mobile app provides.
 
 ##Operations metadata project
 [Download the file](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/raw/master/FMMobile.axpp)
