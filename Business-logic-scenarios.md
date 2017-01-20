@@ -1,21 +1,19 @@
-#Metadata
-Mobile workspace metadata consists of the following customizable/configurable artifact, each exposes their own distinct APIs.
-
-For brevity, we will refer to the mobile workspace metadata simply as _workspace_.
-
-**Common business logic scenarios by artifact type**
-* [Workspace landing page](#landing-page)
+#Common business logic scenarios by artifact type#
+* [Workspace](#workspace)
 * [Pages](#pages)
 * [Actions](#actions)
 * [Controls](#controls)
 
+_For brevity, we frequently refer to **mobile workspace** simply as **workspace** throughout this wiki._
 ***
 
-## Landing page
-The landing page's default behavior is to simply display a list of the Pages contained in the mobile workspace.
+## Workspace
+### Design the landing page 
+The Workspace landing page's default behavior is to simply display a list of the Pages contained in the mobile workspace.
 
-### Design the Landing page 
-Designing the landing page allows customizing it's layout and style.
+Designing the landing page allows overriding the default behavior with customizations to it's layout and style.
+
+**How**:
 
 Call [configureWorkspace](API-reference#configureWorkspace) and pass in a [design](API-reference#design)
 
