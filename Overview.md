@@ -1,6 +1,6 @@
 For general development guidance and architecture overview, see https://ax.help.dynamics.com/en/wiki/mobile-development-handbook/
 
-This wiki is for API level documentation
+This wiki is primarily for Business Logic API documentation
 
 #Reservation management example files
 These files are provided for you to use as development examples.
