@@ -28,7 +28,7 @@ _arguments_
 
 _example_
 
-`metadataService.hideNavigation('Page1','Page2')`
+[`metadataService.hideNavigation('Select-a-customer', 'Select-a-vehicle')`]((../blob/master/business_logic/FM.js#L314))
 
 ***
 # dataService
@@ -49,7 +49,7 @@ _arguments_
 
 _example_
 
-`metadataService.configureWorkspace({design: getReservationWorkspaceDesign()});`
+[`metadataService.configureWorkspace({design: getReservationWorkspaceDesign()});`](../blob/master/business_logic/FM.js#L312)
 ***
 # page-specific
 ***
