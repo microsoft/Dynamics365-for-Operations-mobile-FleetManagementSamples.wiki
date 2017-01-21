@@ -1,6 +1,7 @@
 [[Home|Home]]
 
+[[Business logic events|Business logic events]]
+
 [[Business logic scenarios|Business-logic-scenarios]]
 
-API reference
-* [[Business logic events|Business logic events]]
+[[API reference]|APIindex]
