@@ -1,1 +1,1 @@
-Use the sidebar on the right not navigate.
+Use the sidebar on the right navigate.
