@@ -10,7 +10,7 @@ These files are provided for you to use as development examples.
 ##Operations metadata project
 [Download the file](/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/raw/master/operations_metadata/FMMobile.axpp)
 
-After downloading the file, open Visual Studio on your Operations development environment, then click Dynamics 365 > Import Project, and browse for the downloaded project file. Select to overwrite changes upon import and select to create a new solution. After the import is complete, build the solution (or build the Fleet Management model). 
+After downloading the file, open Visual Studio on your Operations development environment, then click Dynamics 365 > Import Project, and browse for the downloaded project file. On the same dialog, check "overwrite" and check "create a new solution". After the import is complete, build the solution (or build the Fleet Management model). 
 
 You can verify the import and build was successful by logging into the web client for your development environment and seeing if the new menus for the imported forms appear under the Fleet Management area page.
 
