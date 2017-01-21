@@ -1,6 +1,6 @@
 Adds a Navigation control to the specified Page. When a user clicks on the Navigation control they are navigated directly to the target page. If "show count" is enabled for the Navigation control, then the target page is loaded in the background immediately after the source page is loaded (assuming neither page is already cached). 
 
-*arguments*
+#### arguments
 
 * (string) a Page name
 
@@ -18,6 +18,6 @@ Adds a Navigation control to the specified Page. When a user clicks on the Navig
 
     Determines whether to show a count of the items in the target page, if the target page contains a list at the root level.
 
-*example*
+#### example
 
-metadataService.addLink('Customer-details', 'Customer-rentals', 'cust-rentals-nav-control', 'Rentals', true);
+`metadataService.addLink('Customer-details', 'Customer-rentals', 'cust-rentals-nav-control', 'Rentals', true);`
