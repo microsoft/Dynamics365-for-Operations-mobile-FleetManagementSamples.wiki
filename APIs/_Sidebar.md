@@ -16,11 +16,11 @@
 * [[visible|Action.visible]]
 
 #### Page metadata properties 
-* [[design|Page.design]]
+* [[design|Design properties]]
 * [[onDataLoaded|Page.onDataLoaded]]
 
 #### Workspace metadata properties
-* [[design|Workspace.design]]
+* [[design|Design properties]]
 
 #### Control metadata properties
 * Any
@@ -30,8 +30,8 @@
     * [[imageStyle|Image.imageStyle]]
 
 #### dataService
-* [[getEntityData|metadataService.getEntityData]]
-* [[setFieldUpdater|metadataService.setFieldUpdater]]
+* [[getEntityData|dataService.getEntityData]]
+* [[setFieldUpdater|dataService.setFieldUpdater]]
 
 #### Entity data wrapper
 * [[getPropertyValue|EntityDataWrapper.getPropertyValue]]
