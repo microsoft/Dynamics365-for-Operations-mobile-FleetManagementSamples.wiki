@@ -18,4 +18,4 @@ any
 
 *example*
 
-[`metadataService.configureControl('Update-picture', 'FMCustomer_UploadPhoto', { boundField: 'Image' });`](../blob/master/business_logic/FM.js#L333)
+metadataService.configureControl('Update-picture', 'FMCustomer_UploadPhoto', { boundField: 'Image' });

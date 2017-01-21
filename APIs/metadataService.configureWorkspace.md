@@ -8,4 +8,4 @@ Configuring a workspace allows specifying or overriding certain behaviors specif
 
 *example*
 
-[`metadataService.configureWorkspace({design: getReservationWorkspaceDesign()});`](../blob/master/business_logic/FM.js#L310)
+metadataService.configureWorkspace({design: getReservationWorkspaceDesign()});

@@ -12,4 +12,4 @@ Configuring an action allows specifying or overriding certain behaviors specific
 
 *example*
 
-[`metadataService.configureAction('Edit-Reservation', <behaviors to change>)`](../blob/master/business_logic/FM.js#L326)
+metadataService.configureAction('Edit-Reservation', <behaviors to change>)

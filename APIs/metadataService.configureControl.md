@@ -14,4 +14,4 @@ Configuring a control allows specifying or overriding certain behaviors specific
     The property bag containing the properties to set on the control
 *example*
 
-[`metadataService.configureControl('All-Customers', 'FMCustomer_RecId', <behaviors to change>)`](../blob/master/business_logic/FM.js#L318)
+metadataService.configureControl('All-Customers', 'FMCustomer_RecId', <behaviors to change>)

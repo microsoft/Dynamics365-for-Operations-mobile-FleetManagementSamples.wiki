@@ -7,4 +7,4 @@
 
 *example*
 
-[`metadataService.configurePage('Reservation-details', {design: getReservationDetailsDesign()}); `](../blob/master/business_logic/FM.js#L312)
+metadataService.configurePage('Reservation-details', {design: getReservationDetailsDesign()}); 

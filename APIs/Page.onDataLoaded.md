@@ -8,4 +8,4 @@ Allows specifying custom behavior to execute, with access to the data context th
 
 *example*
 
-[`metadataService.configurePage('Reservation-details', { onDataLoaded: pageEvaluatorFunction });`](../blob/master/business_logic/FM.js#L353)
+metadataService.configurePage('Reservation-details', { onDataLoaded: pageEvaluatorFunction });

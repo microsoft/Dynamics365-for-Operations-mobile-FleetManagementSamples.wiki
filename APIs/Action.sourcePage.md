@@ -7,4 +7,4 @@ If set, the specified Page's data is used to pre-populate fields on the Action. 
     The Page containing the data to be used for pre-population.
 
 *example*
-[`metadataService.configureAction('Edit-Reservation', {sourcePage: 'Reservation-details'});`](../blob/master/business_logic/FM.js#L326)
+metadataService.configureAction('Edit-Reservation', {sourcePage: 'Reservation-details'});

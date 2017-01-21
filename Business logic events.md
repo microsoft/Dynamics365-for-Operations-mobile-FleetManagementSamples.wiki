@@ -21,7 +21,7 @@ The code in the event executes synchronously and will completely finish executio
 
 *example*
 
-[`appInit: function (appMetadata) { /// initialization code here }`](../blob/master/business_logic/FM.js#L309)
+appInit: function (appMetadata) { /// initialization code here }
 ***
 ## Page initialization
 The Page initialization event is intended for perfoming data-specific configuration of the Page metadata, or massaging data before it is displayed to the user. This event should not be used for static configuration of Page metadata or for configuration which is not likely to change each time the Page is loaded, such configuration is better suited for the workspace initialization event. 

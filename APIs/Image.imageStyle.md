@@ -14,4 +14,4 @@ image
 
 *example*
 
-[`metadataService.configureControl('All-Customers', 'FMCustomer_Image', { imageStyle: 'circular' });`](../blob/master/business_logic/FM.js#L329)
+metadataService.configureControl('All-Customers', 'FMCustomer_Image', { imageStyle: 'circular' });

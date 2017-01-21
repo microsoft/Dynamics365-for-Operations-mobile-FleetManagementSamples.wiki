@@ -11,4 +11,4 @@ Gets the value of the specified control on the page data wrapper.
 
 *example*
 
-[`var vin = pageDataWrapper.getControlValue('FMVehicle_VIN');`](../blob/master/business_logic/FM.js#L347)
+var vin = pageDataWrapper.getControlValue('FMVehicle_VIN');

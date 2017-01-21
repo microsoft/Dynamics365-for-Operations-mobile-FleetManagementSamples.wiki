@@ -20,4 +20,4 @@ Adds a Navigation control to the specified Page. When a user clicks on the Navig
 
 *example*
 
-[`metadataService.addLink('Customer-details', 'Customer-rentals', 'cust-rentals-nav-control', 'Rentals', true);`](../blob/master/business_logic/FM.js#L316)
+metadataService.addLink('Customer-details', 'Customer-rentals', 'cust-rentals-nav-control', 'Rentals', true);

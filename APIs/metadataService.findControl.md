@@ -12,4 +12,4 @@ Note: Since metadata can be changed at any time by business logic, you must be m
 
 *example*
 
-[`var firstNameControl = metadataService.findControl(newCustomerTaskMetadata, 'FMCustomer_FirstName');`](../blob/master/business_logic/FM.js#L338)
+var firstNameControl = metadataService.findControl(newCustomerTaskMetadata, 'FMCustomer_FirstName');

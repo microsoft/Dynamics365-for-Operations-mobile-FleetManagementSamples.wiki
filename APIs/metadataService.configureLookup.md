@@ -11,4 +11,4 @@ Configures a field on an Action to behave as a lookup. Requires using an exising
 
 *example*
 
-[`metadataService.configureLookup('Add-Reservation', 'FMRental_Customer', { lookupPage: 'All-Customers', valueField: 'FMCustomer_RecId', displayField: 'FMCustomer_FullName'});`](../blob/master/business_logic/FM.js#L323)
+metadataService.configureLookup('Add-Reservation', 'FMRental_Customer', { lookupPage: 'All-Customers', valueField: 'FMCustomer_RecId', displayField: 'FMCustomer_FullName'});

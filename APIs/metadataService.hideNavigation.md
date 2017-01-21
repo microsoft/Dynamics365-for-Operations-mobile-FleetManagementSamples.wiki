@@ -6,4 +6,4 @@ Hides the specified Page(s) from the default landing page.
 
 *example*
 
-[`metadataService.hideNavigation('Select-a-customer', 'Select-a-vehicle')`](../blob/master/business_logic/FM.js#L314)
+metadataService.hideNavigation('Select-a-customer', 'Select-a-vehicle')
