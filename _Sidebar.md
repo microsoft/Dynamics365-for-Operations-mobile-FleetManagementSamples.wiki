@@ -6,3 +6,5 @@
 
 API Reference
 * [[Business logic events|Business logic events]]
+* metadataService
+    * [[addLink|metadataService-addLink]]
