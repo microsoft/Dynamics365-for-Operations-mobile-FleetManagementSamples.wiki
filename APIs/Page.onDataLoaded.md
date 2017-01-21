@@ -10,4 +10,4 @@ Note that if you use this event to make changes to the Page metadata the changes
 
 *example*
 
-metadataService.configurePage('Reservation-details', { onDataLoaded: pageEvaluatorFunction });
+`metadataService.configurePage('Reservation-details', { onDataLoaded: pageEvaluatorFunction });`

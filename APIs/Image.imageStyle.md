@@ -14,4 +14,4 @@ image
 
 *example*
 
-metadataService.configureControl('All-Customers', 'FMCustomer_Image', { imageStyle: 'circular' });
+`metadataService.configureControl('All-Customers', 'FMCustomer_Image', { imageStyle: 'circular' });`

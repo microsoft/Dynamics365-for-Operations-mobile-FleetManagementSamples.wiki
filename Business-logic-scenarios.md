@@ -8,10 +8,10 @@ _For brevity, we frequently refer to **mobile workspace** simply as **workspace*
 ***
 
 ## Workspace
-### Design the landing page 
+### Design the landing Page 
     The Workspace landing page's default behavior is to simply display a list of the Pages contained in the mobile workspace.
 
-    Designing the landing page allows overriding the default behavior with customizations to it's layout and style.
+    Designing the landing Page allows overriding the default behavior with customizations to it's layout and style.
 
     **How**:
 

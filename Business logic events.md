@@ -10,7 +10,7 @@ The workspace initialization event is intended for performing static configurati
 
 The workspace initialization event is fired by the framework only when:
 
-* The user navigates to the workspace's landing page for the first time after opening the app (such as if the user closes, and then re-opens the app).
+* The user navigates to the workspace's landing Page for the first time after opening the app (such as if the user closes, and then re-opens the app).
 * The user performs a pull-to-refresh while they are viewing the workspace's landing page.
 
 The code in the event executes synchronously and will completely finish execution before the user sees the landing page. 
@@ -21,7 +21,7 @@ The code in the event executes synchronously and will completely finish executio
 
 *example*
 
-appInit: function (appMetadata) { /// initialization code here }
+`appInit: function (appMetadata) { /// initialization code here }`
 ***
 ## Page initialization
 The Page initialization event is intended for perfoming data-specific configuration of the Page metadata, or massaging data before it is displayed to the user. This event should not be used for static configuration of Page metadata or for configuration which is not likely to change each time the Page is loaded, such configuration is better suited for the workspace initialization event. 

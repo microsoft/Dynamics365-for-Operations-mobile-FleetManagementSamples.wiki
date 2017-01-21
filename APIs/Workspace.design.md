@@ -6,4 +6,4 @@
 
 *example*
 
-metadataService.configureWorkspace({design: getReservationWorkspaceDesign()});
+`metadataService.configureWorkspace({design: getReservationWorkspaceDesign()});`

@@ -1,4 +1,4 @@
-Configuring an action allows specifying or overriding certain behaviors specific to Actions. 
+Configuring an Action allows specifying or overriding certain behaviors specific to Actions. 
 
 *arguments*
 
@@ -12,4 +12,4 @@ Configuring an action allows specifying or overriding certain behaviors specific
 
 *example*
 
-metadataService.configureAction('Edit-Reservation', <behaviors to change>)
+`metadataService.configureAction('Edit-Reservation', {/// properties to set});`

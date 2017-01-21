@@ -1,4 +1,4 @@
-Gets the value of the specified control on the page data wrapper.
+Gets the value of the specified control on the Page data wrapper.
 
 *arguments*
 
@@ -11,4 +11,4 @@ Gets the value of the specified control on the page data wrapper.
 
 *example*
 
-var vin = pageDataWrapper.getControlValue('FMVehicle_VIN');
+`var vin = pageDataWrapper.getControlValue('FMVehicle_VIN');`

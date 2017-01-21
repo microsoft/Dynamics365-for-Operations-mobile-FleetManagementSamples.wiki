@@ -18,4 +18,4 @@ any
 
 *example*
 
-metadataService.configureControl('Update-picture', 'FMCustomer_UploadPhoto', { boundField: 'Image' });
+`metadataService.configureControl('Update-picture', 'FMCustomer_UploadPhoto', { boundField: 'Image' });`

@@ -8,4 +8,4 @@ Note: Since metadata can be changed at any time by business logic, you must be m
 
 *example*
 
-var newCustomerTaskMetadata = metadataService.findTask("New-customer");
+`var newCustomerTaskMetadata = metadataService.findTask("New-customer");`

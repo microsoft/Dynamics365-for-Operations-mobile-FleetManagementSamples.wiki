@@ -12,4 +12,4 @@ any
 
 *example*
 
-metadataService.configureControl('All-Customers', 'FMCustomer_RecId', { hidden: true });
+`metadataService.configureControl('All-Customers', 'FMCustomer_RecId', { hidden: true });`

@@ -8,4 +8,4 @@ Specifies whether the Action should be visible in the menu on the associated Pag
 
 *example*
 
-metadataService.configureAction('Delete-reservation', { visible: true });
+`metadataService.configureAction('Delete-reservation', { visible: true });`

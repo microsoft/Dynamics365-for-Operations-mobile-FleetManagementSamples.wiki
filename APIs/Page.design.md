@@ -7,4 +7,4 @@
 
 *example*
 
-metadataService.configurePage('Reservation-details', {design: getReservationDetailsDesign()}); 
+`metadataService.configurePage('Reservation-details', {design: getReservationDetailsDesign()});`

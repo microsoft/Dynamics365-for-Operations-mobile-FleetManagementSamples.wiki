@@ -8,4 +8,4 @@ If set to true, specifies that multiple completions of this Action with the same
 
 *example*
 
-metadataService.configureAction('Edit-Reservation', {isIdempotent: true});
+`metadataService.configureAction('Edit-Reservation', {isIdempotent: true});`

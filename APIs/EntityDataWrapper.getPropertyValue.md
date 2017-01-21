@@ -11,4 +11,4 @@ Gets the value of the specified property on the entity data wrapper.
 
 *example*
 
-var rentalStatus = entityDataWrapper.getPropertyValue('RentalStatus');
+`var rentalStatus = entityDataWrapper.getPropertyValue('RentalStatus');`
