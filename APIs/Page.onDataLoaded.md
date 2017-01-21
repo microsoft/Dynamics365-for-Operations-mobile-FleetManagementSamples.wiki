@@ -1,4 +1,6 @@
-Allows specifying custom behavior to execute, with access to the data context that is passed to a Page when the Page is loaded.
+This event is fired after the Page's data has been refreshed or fetched for the first time. 
+
+Note that if you use this event to make changes to the Page metadata the changes will not be reflected until the next time the Page is UI loaded. In general, it is better to make Page metadata changes in [[workspace initialization|Business logic events#workspace-initialization]] or [[page initialization|Business logic events#page-initialization]].
 
 *arguments*
 
