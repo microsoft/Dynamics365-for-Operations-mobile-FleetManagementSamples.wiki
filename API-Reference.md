@@ -26,7 +26,7 @@
     * [getPropertyValue](#entitydatawrapper--getpropertyvalue)
 * [pageDataWrapper](#pagedatawrapper)
     * [getControlValue](#pagedatawrapper--getcontrolvalue)
-    
+
 ***
 # metadataService
 ## addLink
@@ -292,7 +292,7 @@ Hides the specified Page(s) from the default landing page.
 
 ***
 # dataService
-## getEntityData
+## dataService : getEntityData
 Gets a data wrapper for the specified entity and record context.
 
 *arguments*
