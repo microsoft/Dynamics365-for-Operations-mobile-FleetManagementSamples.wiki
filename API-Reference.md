@@ -26,6 +26,7 @@
     * [getPropertyValue](#entitydatawrapper--getpropertyvalue)
 * [pageDataWrapper](#pagedatawrapper)
     * [getControlValue](#pagedatawrapper--getcontrolvalue)
+    
 ***
 # metadataService
 ## addLink
