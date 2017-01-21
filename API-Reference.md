@@ -46,8 +46,8 @@ The workspace initialization event is intended for performing static configurati
 
 The workspace initialization event is fired by the framework only when:
 
-    * The user navigates to the workspace's landing page for the first time after opening the app (such as if the user closes, and then re-opens the app).
-    * The user performs a pull-to-refresh while they are viewing the workspace's landing page.
+* The user navigates to the workspace's landing page for the first time after opening the app (such as if the user closes, and then re-opens the app).
+* The user performs a pull-to-refresh while they are viewing the workspace's landing page.
 
 The code in the event executes synchronously and will completely finish execution before the user sees the landing page. 
 
@@ -64,13 +64,13 @@ The Page initialization event is intended for perfoming data-specific configurat
 
 The Page initialization event is fired by the framework only when:
 
-    * The user navigates into a Page (i.e. from the landing Page or another Page).
-    * The user performs a pull-to-refresh while they are viewing a Page.
+* The user navigates into a Page (i.e. from the landing Page or another Page).
+* The user performs a pull-to-refresh while they are viewing a Page.
 
 The Page initialization event is _not_ fired by the framework when:
 
-    * The user resumes the app.
-    * The user performs a backwards navigation to get to the Page (i.e. navigates backwards from another Page or Action).
+* The user resumes the app.
+* The user performs a backwards navigation to get to the Page (i.e. navigates backwards from another Page or Action).
 
 The code in the event executes synchronously and will completely finish execution before the user sees the Page. 
 
@@ -187,7 +187,8 @@ Configuring a control allows specifying or overriding certain behaviors specific
 Hides the specified control so that it does not appear.
 
 *controlType*
-    any
+
+any
 
 *arguments*
 
@@ -204,7 +205,7 @@ Changes the style of image.
 
 *controlType*
 
-    image
+image
 
 *arguments*
 
@@ -212,7 +213,7 @@ Changes the style of image.
 
     One of the following:
     
-        square, circular or wide
+    square, circular or wide
 
 *example*
 
@@ -223,7 +224,7 @@ Binds an unbound control to the same field as another bound control.
 
 *controlType*
 
-    any
+any
 
 *arguments*
 
@@ -398,6 +399,7 @@ Updates an eitty's field value.
     *function returns*
 
     * (any) the value to set on the field
+    
 ***
 # design 
 *(min-version 1.3.0)*
