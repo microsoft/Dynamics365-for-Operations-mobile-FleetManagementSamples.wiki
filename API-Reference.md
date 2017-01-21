@@ -23,14 +23,19 @@ Adds a Navigation control to the specified Page. When a user clicks on the Navig
 *arguments*
 
 * (string) a Page name
+
     The page to display the control.
 * (string) a Page name
+
     The page to be navigated to when the control is pressed.
 * (string) a unqiue name
+
     Developer-specified name for the control, which must be unique on the Page.
 * (string) a label
+
     The text to display on the Navigation control.
 * (boolean, _default: false_) a flag
+
     Determines whether to show a count of the items in the target page, if the target page contains a list at the root level.
 
 *example*
@@ -44,6 +49,7 @@ Configuring an action allows specifying or overriding certain behaviors specific
 *arguments*
 
 * (string) an Action name
+
     The Action whose behavior is to be changed.
 
 *example*
@@ -56,6 +62,7 @@ If set, the specified Page's data is used to pre-populate fields on the Action. 
 *arguments*
 
 * (string) a Page name
+
     The Page containing the data to be used for pre-population.
 
 *example*
@@ -67,6 +74,7 @@ If set to true, specifies that multiple completions of this Action with the same
 *arguments*
 
 * (boolean, _default: false_) the flag
+
     Setting the flag to true will merge multiple completions of the same Action with the same entity context into a single transaction, when possible.
 
 *example*
@@ -80,6 +88,7 @@ Specifies whether the Action should be visible in the menu on the associated Pag
 *arguments*
 
 * (boolean, _default: true_)
+
     Setting the flag to false will cause the Action to not appear in the menu of the associated Page (if the Page is using it's default design).
 
 *example*
@@ -93,8 +102,10 @@ Configuring a control allows specifying or overriding certain behaviors specific
 *arguments*
 
 * (string) a Page name
+
     The Page that contains the control.
 * (string) a Control name
+
     The control whose behavior is to be changed.
 
 *example*
@@ -109,7 +120,9 @@ Hides the specified control so that it does not appear.
 
 *arguments*
 
-* (boolean) A flag. If set to true, the control is hidden. 
+* (boolean) a flag
+
+    If set to true, the control is hidden. 
 
 *example*
 
@@ -120,38 +133,42 @@ Changes the style of image.
 
 *controlType*
 
-image
+    image
 
 *arguments*
 
-* (string) Style name. One of the following:
+* (string) a style name
+
+    One of the following:
     
-    square, circular or wide
+        square, circular or wide
 
 *example*
 
 [`metadataService.configureControl('All-Customers', 'FMCustomer_Image', { imageStyle: 'circular' });`](../blob/master/business_logic/FM.js#L329)
 ***
 ## configureControl : boundField
-Specifies the entity's field to bind the upload image to. The entity's field must be of type image.
-
-This behavior is specifically for offline scenarios. The image upload control does not have any binding information in metadata, so it must be set explicitly. This behavior specifies that the entity's (image) field should show data from the image to be uploaded.  
-
-For online scenarios, usually the image upload is processed immediately with the server, so the entity field will get the image data directly from the server rather than the offline cache.
+Binds an unbound control to the same field as another bound control.
 
 *controlType*
 
-fileUpload
+    any
 
 *arguments*
 
-* (string) Style name. One of the following:
-    
-    square, circular or wide
+* (string) a Page or Action name
+
+    The name of the control that is boudn to the desired field.
+* (string) a control name
+
+    The name of the unbound control to be bound.
+* (string) a control name
+
+    The name of the control bound to the desired field.
 
 *example*
 
-[`metadataService.configureControl('All-Customers', 'FMCustomer_Image', { imageStyle: 'circular' });`](../blob/master/business_logic/FM.js#L329)
+[`metadataService.configureControl('Update-picture', 'FMCustomer_UploadPhoto', { boundField: 'Image' });`](../blob/master/business_logic/FM.js#L333)
 ***
 ## configureLookup
 Configures a field on an Action to behave as a lookup. Requires using an exising Page which contains a list control.
@@ -195,7 +212,44 @@ Configures a field on an Action to behave as a lookup. Requires using an exising
 [`metadataService.configureWorkspace({design: getReservationWorkspaceDesign()});`](../blob/master/business_logic/FM.js#L310)
 ***
 ## findPage
+Gets a copy of the current metadata instance of a specified Page, for the purpose of inspecting the metadata. (not to be used for changing the metadata) 
+
+Note: Since metadata can be changed at any time by business logic, you must be mindful of when you use this API to get a copy as it will reflect the state of the metadata at the time the call is made.
+
+*arguments*
+
+* (string) a Page name 
+
+*example*
+
+`var reservationDetailsMetadata = metadataService.findPage("Reservation-details");`
+***
+## findTask
+Gets a copy of the current metadata instance of a specified Action, for the purpose of inspecting the metadata. (not to be used for changing the metadata) 
+
+Note: Since metadata can be changed at any time by business logic, you must be mindful of when you use this API to get a copy as it will reflect the state of the metadata at the time the call is made.
+
+*arguments*
+
+* (string) an Action name 
+
+*example*
+
+[`var newCustomerTaskMetadata = metadataService.findTask("New-customer");`](../blob/master/business_logic/FM.js#L336)
+***
 ## findControl
+Gets a copy of the current metadata instance of a specified control, for the purpose of inspecting the metadata. (not to be used for changing the metadata) 
+
+Note: Since metadata can be changed at any time by business logic, you must be mindful of when you use this API to get a copy as it will reflect the state of the metadata at the time the call is made.
+
+*arguments*
+
+* (string) a control name 
+
+*example*
+
+[`var firstNameControl = metadataService.findControl(newCustomerTaskMetadata, 'FMCustomer_FirstName');`](../blob/master/business_logic/FM.js#L338)
+***
 ## findTask
 ## hideNavigation
 Hides the specified Page(s) from the default landing page.
