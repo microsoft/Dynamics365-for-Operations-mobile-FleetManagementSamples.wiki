@@ -4,4 +4,4 @@
 
 [[Business logic scenarios|Business-logic-scenarios]]
 
-[[API reference]|APIindex]
+[[API reference|APIindex]]
