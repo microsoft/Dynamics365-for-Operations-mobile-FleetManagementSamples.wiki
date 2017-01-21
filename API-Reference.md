@@ -7,15 +7,25 @@
     * [configureControl](#configurecontrol)
         * [hidden](#configurecontrol--hidden)
         * [image : imageStyle](#configurecontrol--imagestyle)
-        * [image upload : boundField](#configurecontrol---boundfield)
+        * [image upload : boundField](#configurecontrol--boundfield)
     * [configureLookup](#configurelookup)
     * [configurePage](#configurepage)
         * [design](#configurepage--design)
+        * [onDataLoaded](#configurepage--ondataloaded)
     * [configureWorkspace](#configureworkspace)
         * [design](#configureworkspace--design)
     * [hideNavigation](#hidenavigation)
-    * [configureWorkspace](#configureworkspace)
-
+    * [findPage](#findpage)
+    * [findTask](#findtask)
+    * [findControl](#findcontrol)
+* [dataService](#dataservice)
+    * [getEntityData](#dataservice--getentitydata)
+* [design](#design)
+* [cacheService](#cacheservice)
+* [entitydatawrapper](#entitydatawrapper)
+    * [getPropertyValue](#entitydatawrapper--getpropertyvalue)
+* [pageDataWrapper](#pagedatawrapper)
+    * [getControlValue](#pagedatawrapper--getcontrolvalue)
 # metadataService
 ## addLink
 Adds a Navigation control to the specified Page. When a user clicks on the Navigation control they are navigated directly to the target page. If "show count" is enabled for the Navigation control, then the target page is loaded in the background immediately after the source page is loaded (assuming neither page is already cached). 
@@ -198,6 +208,19 @@ Configures a field on an Action to behave as a lookup. Requires using an exising
 
 [`metadataService.configurePage('Reservation-details', {design: getReservationDetailsDesign()}); `](../blob/master/business_logic/FM.js#L312)
 ***
+## configurePage : onDataLoaded
+Allows specifying custom behavior to execute, with access to the data context that is passed to a Page when the Page is loaded.
+
+*arguments*
+
+* (function) a handler
+
+    The function to execute when the Page data is loaded. The function will be passed an instance of a [pageDataWrapper](#pagedatawrapper).
+
+*example*
+
+[`metadataService.configurePage('Reservation-details', { onDataLoaded: pageEvaluatorFunction });`](../blob/master/business_logic/FM.js#L353)
+***
 ## configureWorkspace
 *(min-version 1.3.0)*
 ## configureWorkspace : design
@@ -244,13 +267,16 @@ Note: Since metadata can be changed at any time by business logic, you must be m
 
 *arguments*
 
+* (metadata) a metadata instance
+
+    The metadata instance that contains the control to find.
+
 * (string) a control name 
 
 *example*
 
 [`var firstNameControl = metadataService.findControl(newCustomerTaskMetadata, 'FMCustomer_FirstName');`](../blob/master/business_logic/FM.js#L338)
 ***
-## findTask
 ## hideNavigation
 Hides the specified Page(s) from the default landing page.
 
@@ -264,17 +290,64 @@ Hides the specified Page(s) from the default landing page.
 
 ***
 # dataService
-## getControlValue
-## getPropertyValue
-***
-# cacheService
+## getEntityData
+Gets a data wrapper for the specified entity and record context.
+
+*arguments*
+
+* (string) entity name 
+    The name of the entity.
+
+* (string) entity record id
+    The id representing the context.
+
+*returns*
+
+* (object) an [entityDataWrapper](#entitydatawrapper)
+
+    An object wrapping for the specified entity context, providing read access.
+
+*example*
+
+`var entityDataWrapper = dataService.getEntityData("MyTable", "00001");`
+
 ***
 # design (min-version 1.3.0)
 ***
-# control-specific
+# cacheService
 ***
-# workspace-specific
+# entityDataWrapper
+## entityDataWrapper: getPropertyValue
+Gets the value of the specified property on the entity data wrapper.
+
+*arguments*
+
+* (string) property name 
+    The name of the entity.
+
+*returns*
+
+* (varies) the value
+
+*example*
+
+[`var rentalStatus = entityDataWrapper.getPropertyValue('RentalStatus');`](../blob/master/business_logic/FM.js#L371)
+
 ***
-# page-specific
+# pageDataWrapper 
+## pageDataWrapper : getControlValue 
+Gets the value of the specified control on the page data wrapper.
+
+*arguments*
+
+* (string) control name 
+    The name of the control.
+
+*returns*
+
+* (varies) the value
+
+*example*
+
+[`var vin = pageDataWrapper.getControlValue('FMVehicle_VIN');`](../blob/master/business_logic/FM.js#L347)
 ***
-# action-specific
