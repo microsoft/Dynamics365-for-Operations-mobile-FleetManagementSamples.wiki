@@ -1,4 +1,4 @@
-### metadataService
+#### metadataService
 * [[addLink|metadataService.addLink]]
 * [[configureAction|metadataService.configureAction]]        
 * [[configureControl|metadataService.configureControl]]
@@ -10,33 +10,33 @@
 * [[findTask|metadataService.findTask]]
 * [[hideNavigation|metadataService.hideNavigation]]  
 
-### Action metadata properties
+#### Action metadata properties
 * [[sourcePage|Action.sourcePage]]
 * [[isIdempotent|Action.isIdempotent]]
 * [[isIdempotent|Action.visible]]
 
-### Page metadata properties 
+#### Page metadata properties 
 * [[design|Page.design]]
 * [[onDataLoaded|Page.onDataLoaded]]
 
-### Workspace metadata properties
+#### Workspace metadata properties
 * [[design|Workspace.design]]
 
-### Control metadata properties
+#### Control metadata properties
 * Any
     * [[boundField|Control.boundField]]    
     * [[hidden|Control.hidden]]
 * Image
     * [[imageStyle|Image.imageStyle]]
 
-### dataService
+#### dataService
 * [[getEntityData|metadataService.getEntityData]]
 * [[setFieldUpdater|metadataService.setFieldUpdater]]
-* Entity data wrapper
-    * [[getPropertyValue|EntityDataWrapper.getPropertyValue]]
-* Page data wrapper
-    * [[getControlValue|pageDataWrapper.getControlValue]]
 
-### cacheService
+#### Entity data wrapper
+* [[getPropertyValue|EntityDataWrapper.getPropertyValue]]
 
-### design
+#### Page data wrapper
+* [[getControlValue|pageDataWrapper.getControlValue]]
+
+#### design
