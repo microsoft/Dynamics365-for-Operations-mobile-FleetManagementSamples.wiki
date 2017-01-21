@@ -1,7 +1,3 @@
-For general development guidance and architecture overview, see https://ax.help.dynamics.com/en/wiki/mobile-development-handbook/
-
-This wiki is primarily for Business Logic API documentation
-
 #Reservation management example files
 These files are provided for you to use as development examples.
 
@@ -14,7 +10,7 @@ These files are provided for you to use as development examples.
 ##Operations metadata project
 [Download the file](/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/raw/master/operations_metadata/FMMobile.axpp)
 
-After downloading the file, open Visual Studio on your Operations development environment, then click Dynamics 365 > Import Project, and browse for the downloaded project file. Select to overwrite changes upon import and select to create a new solution. After the import is complete, build the solution (or build the Fleet Management model). 
+After downloading the file, open Visual Studio on your Operations development environment, then click Dynamics 365 > Import Project, and browse for the downloaded project file. On the same dialog, check "overwrite" and check "create a new solution". After the import is complete, build the solution (or build the Fleet Management model). 
 
 You can verify the import and build was successful by logging into the web client for your development environment and seeing if the new menus for the imported forms appear under the Fleet Management area page.
 
@@ -31,7 +27,7 @@ This file contains many metadata descriptions for the pages, actions, controls a
 [View the file](/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/business_logic/FM.js)
 
 The business logic provides an extensibility layer to the mobile workspace to allow customizing:
-* [[Metadata|Business logic events]]
-* [[Business data|Business logic events]]
+* Metadata
+* Business data
 * Offline-first business behaviors
 * Layout and style

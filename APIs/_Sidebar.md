@@ -13,7 +13,7 @@
 #### Action metadata properties
 * [[sourcePage|Action.sourcePage]]
 * [[isIdempotent|Action.isIdempotent]]
-* [[isIdempotent|Action.visible]]
+* [[visible|Action.visible]]
 
 #### Page metadata properties 
 * [[design|Page.design]]
