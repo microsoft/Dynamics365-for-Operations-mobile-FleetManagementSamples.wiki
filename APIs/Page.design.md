@@ -1,10 +1,10 @@
 *(min-version 1.3.0)*
 
-*arguments*
+#### arguments
 
 * (object) design
     The object containing the Page's layout properties, style properties, and child items to render.
 
-*example*
+#### example
 
 `metadataService.configurePage('Reservation-details', {design: getReservationDetailsDesign()});`

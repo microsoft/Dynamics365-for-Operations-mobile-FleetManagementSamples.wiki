@@ -1,14 +1,14 @@
 Gets the value of the specified control on the Page data wrapper.
 
-*arguments*
+#### arguments
 
 * (string) control name 
     The name of the control.
 
-*returns*
+#### returns
 
 * (varies) the value
 
-*example*
+#### example
 
 `var vin = pageDataWrapper.getControlValue('FMVehicle_VIN');`

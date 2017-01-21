@@ -4,12 +4,12 @@ Hides the specified control so that it does not appear.
 
 any
 
-*arguments*
+#### arguments
 
 * (boolean) a flag
 
     If set to true, the control is hidden. 
 
-*example*
+#### example
 
 `metadataService.configureControl('All-Customers', 'FMCustomer_RecId', { hidden: true });`

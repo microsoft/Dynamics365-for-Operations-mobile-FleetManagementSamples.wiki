@@ -1,6 +1,6 @@
 Configuring a Page allows specifying or overriding certain behaviors specific to the Page. 
 
-*arguments*
+#### arguments
 
 * (string) a Page name
 
@@ -10,6 +10,6 @@ Configuring a Page allows specifying or overriding certain behaviors specific to
 
     The property bag containing the properties to set on the Page
 
-*example*
+#### example
 
 `metadataService.configurePage('Reservation-details', {/// properties to set});`

@@ -2,7 +2,7 @@ Gets a copy of the current metadata instance of a specified control, for the pur
 
 Note: Since metadata can be changed at any time by business logic, you must be mindful of when you use this API to get a copy as it will reflect the state of the metadata at the time the call is made.
 
-*arguments*
+#### arguments
 
 * (metadata) a metadata instance
 
@@ -10,6 +10,6 @@ Note: Since metadata can be changed at any time by business logic, you must be m
 
 * (string) a control name 
 
-*example*
+#### example
 
 `var firstNameControl = metadataService.findControl(newCustomerTaskMetadata, 'FMCustomer_FirstName');`

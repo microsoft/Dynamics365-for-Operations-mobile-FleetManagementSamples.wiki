@@ -1,9 +1,9 @@
 Hides the specified Page(s) from the default landing page.
 
-*arguments*
+#### arguments
 
 * (string) Page name(s) 
 
-*example*
+#### example
 
 `metadataService.hideNavigation('Select-a-customer', 'Select-a-vehicle');`

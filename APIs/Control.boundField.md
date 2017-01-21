@@ -4,7 +4,7 @@ Binds an unbound control to the same field as another bound control.
 
 any
 
-*arguments*
+#### arguments
 
 * (string) a Page or Action name
 
@@ -16,6 +16,6 @@ any
 
     The name of the control bound to the desired field.
 
-*example*
+#### example
 
 `metadataService.configureControl('Update-picture', 'FMCustomer_UploadPhoto', { boundField: 'Image' });`

@@ -1,9 +1,9 @@
 *(min-version 1.3.0)*
 
-*arguments*
+#### arguments
 
 * ([design](#design)) Design object 
 
-*example*
+#### example
 
 `metadataService.configureWorkspace({design: getReservationWorkspaceDesign()});`

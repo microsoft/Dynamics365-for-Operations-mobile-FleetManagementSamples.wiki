@@ -1,14 +1,14 @@
 Gets the value of the specified property on the entity data wrapper.
 
-*arguments*
+#### arguments
 
 * (string) property name 
     The name of the entity.
 
-*returns*
+#### returns
 
 * (varies) the value
 
-*example*
+#### example
 
 `var rentalStatus = entityDataWrapper.getPropertyValue('RentalStatus');`

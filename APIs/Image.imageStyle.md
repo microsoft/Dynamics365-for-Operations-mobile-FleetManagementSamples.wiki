@@ -4,7 +4,7 @@ Changes the style of image.
 
 image
 
-*arguments*
+#### arguments
 
 * (string) a style name
 
@@ -12,6 +12,6 @@ image
     
     square, circular or wide
 
-*example*
+#### example
 
 `metadataService.configureControl('All-Customers', 'FMCustomer_Image', { imageStyle: 'circular' });`

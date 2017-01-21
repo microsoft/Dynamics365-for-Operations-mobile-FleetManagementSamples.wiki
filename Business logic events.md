@@ -15,11 +15,11 @@ The workspace initialization event is fired by the framework only when:
 
 The code in the event executes synchronously and will completely finish execution before the user sees the landing page. 
 
-*arguments* 
+#### arguments 
 
 * (object) the read-only workspace metadata
 
-*example*
+#### example
 
 `appInit: function (appMetadata) { /// initialization code here }`
 ***

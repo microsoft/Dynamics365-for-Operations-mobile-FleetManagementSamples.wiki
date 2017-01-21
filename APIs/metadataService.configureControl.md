@@ -1,6 +1,6 @@
 Configuring a control allows specifying or overriding certain behaviors specific to the control. Note that the available behaviors vary by control type.
 
-*arguments*
+#### arguments
 
 * (string) a Page or Action name
 
@@ -12,6 +12,6 @@ Configuring a control allows specifying or overriding certain behaviors specific
 * {object} properties
 
     The property bag containing the properties to set on the control
-*example*
+#### example
 
 `metadataService.configureControl('All-Customers', 'FMCustomer_RecId', {/// properties to set});`

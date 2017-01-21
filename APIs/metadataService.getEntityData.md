@@ -1,6 +1,6 @@
 Gets a data wrapper for the specified entity and record context.
 
-*arguments*
+#### arguments
 
 * (string) entity name 
     The name of the entity.
@@ -8,12 +8,12 @@ Gets a data wrapper for the specified entity and record context.
 * (string) entity record id
     The id representing the context.
 
-*returns*
+#### returns
 
 * (object) an [entityDataWrapper](#entitydatawrapper)
 
     An object wrapping for the specified entity context, providing read access.
 
-*example*
+#### example
 
 `var entityDataWrapper = dataService.getEntityData("MyTable", "00001");`

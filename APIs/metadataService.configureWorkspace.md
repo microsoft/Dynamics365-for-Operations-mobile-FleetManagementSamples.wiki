@@ -1,11 +1,11 @@
 Configuring a workspace allows specifying or overriding certain behaviors specific to the workspace. 
 
-*arguments*
+#### arguments
 
 * {object} properties
 
     The property bag containing the properties to set on the workspace
 
-*example*
+#### example
 
 `metadataService.configureWorkspace({/// properties to set});`
