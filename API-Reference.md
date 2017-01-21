@@ -26,6 +26,7 @@
     * [getPropertyValue](#entitydatawrapper--getpropertyvalue)
 * [pageDataWrapper](#pagedatawrapper)
     * [getControlValue](#pagedatawrapper--getcontrolvalue)
+***
 # metadataService
 ## addLink
 Adds a Navigation control to the specified Page. When a user clicks on the Navigation control they are navigated directly to the target page. If "show count" is enabled for the Navigation control, then the target page is loaded in the background immediately after the source page is loaded (assuming neither page is already cached). 
