@@ -1,32 +1,5 @@
 # Index
-* [metadataService](#metadataservice)
-    * [addLink](#addlink)
-    * [configureAction](#configureaction)
-        * [sourcePage](#configureaction--sourcepage)
-        * [isIdempotent](#configureaction--isidempotent)
-    * [configureControl](#configurecontrol)
-        * [hidden](#configurecontrol--hidden)
-        * [image : imageStyle](#configurecontrol--imagestyle)
-        * [image upload : boundField](#configurecontrol--boundfield)
-    * [configureLookup](#configurelookup)
-    * [configurePage](#configurepage)
-        * [design](#configurepage--design)
-        * [onDataLoaded](#configurepage--ondataloaded)
-    * [configureWorkspace](#configureworkspace)
-        * [design](#configureworkspace--design)
-    * [hideNavigation](#hidenavigation)
-    * [findControl](#findcontrol)
-    * [findPage](#findpage)
-    * [findTask](#findtask)
-* [dataService](#dataservice)
-    * [getEntityData](#dataservice--getentitydata)
-    * [setFieldUpdater](#dataservice--setfieldupdater)
-* [design](#design)
-* [cacheService](#cacheservice)
-* [entitydatawrapper](#entitydatawrapper)
-    * [getPropertyValue](#entitydatawrapper--getpropertyvalue)
-* [pageDataWrapper](#pagedatawrapper)
-    * [getControlValue](#pagedatawrapper--getcontrolvalue)
+
 
 ***
 ## Other events
@@ -54,17 +27,7 @@ Configuring an action allows specifying or overriding certain behaviors specific
 
 [`metadataService.configureAction('Edit-Reservation', <behaviors to change>)`](../blob/master/business_logic/FM.js#L326)
 ***
-## configureAction : sourcePage
-If set, the specified Page's data is used to pre-populate fields on the Action. For an Action field to pre-populate it must share a binding with a field on the Page (i.e. same Entity, same Entity field).
 
-*arguments*
-
-* (string) a Page name
-
-    The Page containing the data to be used for pre-population.
-
-*example*
-[`metadataService.configureAction('Edit-Reservation', {sourcePage: 'Reservation-details'});`](../blob/master/business_logic/FM.js#L326)
 ***
 ## configureAction : isIdempotent
 If set to true, specifies that multiple completions of this Action with the same entity context should be merged into a single transaction on that entity context (instead of multiple sequential transactions). This behavior will usually apply during offline scenarios when an Action used to edit an entity context has been completed multiple times. During connected scenarios there is no opportunity/time for the user to repeat the Action since the first completed Action is usually sent to the server immediately.
