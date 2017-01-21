@@ -1,1 +1,0 @@
-Use the sidebar on the right navigate.

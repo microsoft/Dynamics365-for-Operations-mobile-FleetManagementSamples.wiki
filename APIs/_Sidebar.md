@@ -39,4 +39,4 @@
 #### Page data wrapper
 * [[getControlValue|pageDataWrapper.getControlValue]]
 
-#### design
+#### [[Design properties|Design properties]]
