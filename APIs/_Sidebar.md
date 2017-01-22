@@ -16,7 +16,7 @@
 * [[visible|Action.visible]]
 
 #### Page metadata properties 
-* [[design|Design properties]]
+* "[[design|Design properties]]"
 * [[onDataLoaded|Page.onDataLoaded]]
 
 #### Workspace metadata properties
@@ -40,12 +40,12 @@
 * [[getControlValue|pageDataWrapper.getControlValue]]
 
 #### [[Design properties|Design properties]]
-* generic component properties
-    * [[padding|generic.padding]]
-* block container component properties
-* flex container component properties
-    * [[flexFlow|flex-container.flexFlow]]
-* reference control component properties
-    * [[name|control-reference.name]]
-* new control component properties
-    * [[type|new-control.type]]
+##### generic
+* [[padding|generic.padding]]
+##### block container
+##### flex container
+* [[flexFlow|flex-container.flexFlow]]
+##### reference control
+* [[name|control-reference.name]]
+##### new control
+* [[type|new-control.type]]
