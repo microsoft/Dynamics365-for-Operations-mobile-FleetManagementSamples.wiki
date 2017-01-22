@@ -27,7 +27,16 @@
     * [[boundField|Control.boundField]]    
     * [[hidden|Control.hidden]]
 * Image
+    * [[height|Image.height]]
+    * [[width|Image.width]]
     * [[imageStyle|Image.imageStyle]]
+* Navigation
+    * [[label|Navigation.label]]
+    * [[style|Navigation.style]]
+    * [[showCount|Navigation.showCount]]
+    * [[icon|Navigation.icon]]
+    * [[backgroundColor|Navigation.backgroundColor]]
+    * [[navigation|Navigation.navigation]]
 
 #### dataService
 * [[getEntityData|dataService.getEntityData]]
@@ -40,12 +49,22 @@
 * [[getControlValue|pageDataWrapper.getControlValue]]
 
 #### [[Design properties|Design properties]]
-##### generic
-* [[padding|generic.padding]]
-##### block container
-##### flex container
-* [[flexFlow|flex-container.flexFlow]]
-##### reference control
-* [[name|control-reference.name]]
-##### new control
-* [[type|new-control.type]]
+* generic
+    * [[padding|generic.padding]]
+* generic container
+    * [[allowScroll|container.allowScroll]]
+    * [[background|container.background]]
+    * [[itemBorder|container.itemBorder]]
+    * [[items|container.items]]
+* block container
+* flex container
+    * [[flexFlow|flex-container.flexFlow]]
+    * [[alignItems|flex-container.alignItems]]
+    * [[justifyItems|flex-container.justifyItems]]
+* items
+    * [[flexSize|item.flexSize]]
+    * [[border|item.border]]
+* reference control
+    * [[name|control-reference.name]]
+* new control
+    * [[type|new-control.type]]

@@ -5,7 +5,8 @@ This property is an alias for the CSS property "flex-flow". Please refer to this
 <https://css-tricks.com/snippets/css/a-guide-to-flexbox>          
 
 #### arguments
-*see <https://css-tricks.com/snippets/css/a-guide-to-flexbox>    
+
+* see <https://css-tricks.com/snippets/css/a-guide-to-flexbox>    
    
 #### example
 
