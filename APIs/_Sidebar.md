@@ -16,11 +16,11 @@
 * [[visible|Action.visible]]
 
 #### Page metadata properties 
-* [[design|Design properties]]
+* [[the design property|Design properties]]
 * [[onDataLoaded|Page.onDataLoaded]]
 
 #### Workspace metadata properties
-* "[[design|Design properties]]"
+* [[the design property|Design properties]]
 
 #### Control metadata properties
 * Any
