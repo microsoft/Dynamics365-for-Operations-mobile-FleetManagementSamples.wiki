@@ -20,7 +20,7 @@
 * [[onDataLoaded|Page.onDataLoaded]]
 
 #### Workspace metadata properties
-* [[design|Design properties]]
+* "[[design|Design properties]]"
 
 #### Control metadata properties
 * Any
