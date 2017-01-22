@@ -7,7 +7,7 @@ A property which can be optionally specified on a Page, Action or other Componen
 
 A component can be one of the following:
 
-* non-flex container component (default) 
+* block container component (default) 
     A container with CSS block behaviors (equivalent to CSS style "display: block"")
 
 * flex container component
