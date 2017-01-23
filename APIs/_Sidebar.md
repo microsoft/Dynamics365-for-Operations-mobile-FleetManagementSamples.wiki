@@ -1,3 +1,5 @@
+[[Home|Home]]
+
 #### metadataService
 * [[addLink|metadataService.addLink]]
 * [[configureAction|metadataService.configureAction]]        
