@@ -1,3 +1,9 @@
+#Getting started
+Below you will find information on getting access to the Reservation management example mobile workspace.
+
+After you have gotten familiar with writing business logic, you can use the sidebar on the right to explore [[common Business Logic scenarios|Business logic scenarios]] and the [[API reference documentation|API]].
+
+
 #Reservation management example files
 These files are provided for you to use as development examples.
 
