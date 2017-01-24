@@ -14,7 +14,6 @@ The navigationOverride is an object which exposes the following properties.
     * pageId:
         The Id of the Page to navigate to. You can use metadataService.findPage to locate the desired Page, then access the Id property on the metadata.
 
-
 #### example
 
 		navigation.params.pageId = metadataService.findPage("Customer-details").Id;
