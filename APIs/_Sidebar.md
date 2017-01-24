@@ -16,6 +16,7 @@
 * [[sourcePage|Action.sourcePage]]
 * [[isIdempotent|Action.isIdempotent]]
 * [[visible|Action.visible]]
+* [[onComplete|Action.onComplete]]
 
 #### Page metadata properties 
 * [[the design property|Design properties]]
@@ -51,7 +52,6 @@
 
 #### [[Entity Data wrapper|entityDataWrapper]]
 * [[getPropertyValue|entityDataWrapper.getPropertyValue]]
-* [[setPropertyValue|entityDataWrapper.setPropertyValue]]
 
 #### [[Design properties|Design properties]]
 * generic
@@ -73,3 +73,6 @@
     * [[name|control-reference.name]]
 * new control
     * [[type|new-control.type]]
+
+* Misc
+    *[[navigationOverride|navigationOverride]]
