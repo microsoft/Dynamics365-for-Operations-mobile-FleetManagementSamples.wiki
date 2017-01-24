@@ -20,6 +20,7 @@
 #### Page metadata properties 
 * [[the design property|Design properties]]
 * [[onDataLoaded|Page.onDataLoaded]]
+* [[foo|Page.foo]]
 
 #### Workspace metadata properties
 * [[the design property|Design properties]]
