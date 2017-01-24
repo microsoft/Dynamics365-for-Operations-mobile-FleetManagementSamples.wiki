@@ -13,3 +13,9 @@ The navigationOverride is an object which exposes the following properties.
         The data context to be passed to the navigation target. This will default to the data context of the current Page/Action (if any specific context exists).
     * pageId:
         The Id of the Page to navigate to. You can use metadataService.findPage to locate the desired Page, then access the Id property on the metadata.
+
+
+#### example
+
+		navigation.params.pageId = metadataService.findPage("Customer-details").Id;
+        navigation.params.pageId = dataService.getEntityData("FMCustomer",entityId);
