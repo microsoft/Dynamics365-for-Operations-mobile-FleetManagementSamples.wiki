@@ -11,7 +11,6 @@ To enable the barcode scanning capability for a string field, set the extType to
 `metadataService.configureControl('Update-Customer-Details', 'FMCustomer_DriverLicense', {extType: "Barcode"});`
 
 #### images
-
-![](https://msdynamics.blob.core.windows.net/media/2017/01/barcode_12-e1485226337525.png)
+![](https://msdynamics.blob.core.windows.net/media/2017/01/barcode_2-e1485226138286.png)
 ![](https://msdynamics.blob.core.windows.net/media/2017/01/barcode_3-e1485226113816.png)
-![](https://msdynamics.blob.core.windows.net/media/2017/01/barcode_1-e1485225777697.png)
+![](https://msdynamics.blob.core.windows.net/media/2017/01/barcode_12-e1485226337525.png)
