@@ -28,6 +28,7 @@
 * Any
     * [[boundField|Control.boundField]]    
     * [[hidden|Control.hidden]]
+    * [[extType|Control.extType]]
 * Image
     * [[height|Image.height]]
     * [[width|Image.width]]
