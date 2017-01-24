@@ -2,6 +2,11 @@ A field bound to a string type can be given additional barcode scanning capabili
 
 To enable the barcode scanning capability for a string field, set the extType to Barcode.
 
+#### barcode formats
+
+We are using a Cordova based plugin for barcode scanning. You can see this page for information on the barcode formats supported by this plugin:
+<https://github.com/phonegap/phonegap-plugin-barcodescanner>
+
 #### arguments
 
 * (string) the extended type 
