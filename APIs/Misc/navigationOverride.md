@@ -6,13 +6,17 @@ The navigationOverride is an object which exposes the following properties.
 
     The type of UI to naviagte to. Leave this on its default value, which allows navigating to other Pages. 
 
-* params
-    * appId:
-        The Id of the mobile workspace that contains the navigation target. This will default to the mobile workspace that the business logic is associated with.
-    * pageContext:
-        The data context to be passed to the navigation target. This will default to the data context of the current Page/Action (if any specific context exists).
-    * pageId:
-        The Id of the Page to navigate to. You can use metadataService.findPage to locate the desired Page, then access the Id property on the metadata.
+* params.appId
+
+The Id of the mobile workspace that contains the navigation target. This will default to the mobile workspace that the business logic is associated with.
+
+* params.pageContext
+
+The data context to be passed to the navigation target. This will default to the data context of the current Page/Action (if any specific context exists).
+
+* params.pageId
+
+The Id of the Page to navigate to. You can use metadataService.findPage to locate the desired Page, then access the Id property on the metadata.
 
 #### example
 
