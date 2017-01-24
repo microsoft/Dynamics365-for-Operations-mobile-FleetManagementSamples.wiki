@@ -10,4 +10,4 @@ Determines the extended type of the control. This allows providing a control wit
 
 #### list of extended types 
 
-* [[bardcode|Barcode scanner]]
+* [[Bardcode|Barcode scanner]]

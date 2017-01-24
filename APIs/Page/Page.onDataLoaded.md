@@ -6,8 +6,10 @@ Note that if you use this event to make changes to the Page metadata the changes
 
 * (function) a handler
 
-    The function to execute when the Page data is loaded. The function will be passed an instance of a [pageDataWrapper](#pagedatawrapper).
+    The function to execute when the Page data is loaded. The function will be passed an instance of a [[dataWrapper|dataWrapper]].
 
 #### example
 
-`metadataService.configurePage('Reservation-details', { onDataLoaded: pageEvaluatorFunction });`
+    appInit: function(appMetadata){
+        metadataService.configurePage('Reservation-details', { onDataLoaded: reservationDetailsLoaded });
+    }

@@ -44,11 +44,9 @@
 * [[getEntityData|dataService.getEntityData]]
 * [[setFieldUpdater|dataService.setFieldUpdater]]
 
-#### Entity data wrapper
-* [[getPropertyValue|EntityDataWrapper.getPropertyValue]]
-
-#### Page data wrapper
-* [[getControlValue|pageDataWrapper.getControlValue]]
+#### [[Data wrapper|dataWrapper]]
+* [[getControlValue|dataWrapper.getControlValue]]
+* [[setControlValue|dataWrapper.setControlValue]]
 
 #### [[Design properties|Design properties]]
 * generic
