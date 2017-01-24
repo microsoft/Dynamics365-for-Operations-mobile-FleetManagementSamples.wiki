@@ -10,7 +10,7 @@ Gets a data wrapper for the specified entity and record context.
 
 #### returns
 
-* (object) an [entityDataWrapper](#entitydatawrapper)
+* (object) an [[entityDataWrapper|entityDataWrapper]]
 
     An object wrapping for the specified entity context, providing read access.
 

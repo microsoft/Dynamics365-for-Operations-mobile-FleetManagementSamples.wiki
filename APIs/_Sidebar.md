@@ -41,13 +41,17 @@
     * [[backgroundColor|Navigation.backgroundColor]]
     * [[navigation|Navigation.navigation]]
 
+#### [[Data wrapper|dataWrapper]]
+* [[getControlValue|dataWrapper.getControlValue]]
+* [[setControlValue|dataWrapper.setControlValue]]
+
 #### dataService
 * [[getEntityData|dataService.getEntityData]]
 * [[setFieldUpdater|dataService.setFieldUpdater]]
 
-#### [[Data wrapper|dataWrapper]]
-* [[getControlValue|dataWrapper.getControlValue]]
-* [[setControlValue|dataWrapper.setControlValue]]
+#### [[Entity Data wrapper|entityDataWrapper]]
+* [[getPropertyValue|entityDataWrapper.getPropertyValue]]
+* [[setPropertyValue|entityDataWrapper.setPropertyValue]]
 
 #### [[Design properties|Design properties]]
 * generic
