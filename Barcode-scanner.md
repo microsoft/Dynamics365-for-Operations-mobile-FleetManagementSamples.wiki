@@ -12,6 +12,6 @@ To enable the barcode scanning capability for a string field, set the extType to
 
 #### images
 
-![](https://msdynamics.blob.core.windows.net/media/2017/01/barcode_2-e1485225798301.png)
-![](https://msdynamics.blob.core.windows.net/media/2017/01/barcode_3-e1485225816271.png)
+![](https://msdynamics.blob.core.windows.net/media/2017/01/barcode_3-e1485226113816.png)
+![](https://msdynamics.blob.core.windows.net/media/2017/01/barcode_3-e1485226113816.png)
 ![](https://msdynamics.blob.core.windows.net/media/2017/01/barcode_1-e1485225777697.png)
