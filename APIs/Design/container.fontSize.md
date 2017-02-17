@@ -1,0 +1,11 @@
+The font size of a container. This carries through the children of the container and addjusts the line height accordingly.
+
+#### arguments
+
+* (string) a font size
+
+    _xx-small, x-small, small, medium, large, x-large, xx-large_
+
+#### example
+
+`{"fontSize": "xx-small"}`

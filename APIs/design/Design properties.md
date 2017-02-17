@@ -33,7 +33,7 @@ There are four types of properties which can be set on a component. Those types 
 	
 All properties are specified on a component in the same way (they are just key-value pairs specified on a component's JSON object). But which of the properties is applicable depends on the type of component the property is applied to.
 
-For properties which have a pre-defined list of possible values, the first value displayed in the documentation is the default value for the property. In most cases, if you do not specify a property at all, by omitting it from the JSON objet, then the property will behavir as if you set its default value.
+For properties which have a pre-defined list of possible values, the first value displayed in the documentation is the default value for the property. In most cases, if you do not specify a property at all, by omitting it from the JSON object, then the property will behavir as if you set its default value.
 
 * Generic properties can be applied to all component types.
 * All property names should not be enclosed in quotes.
