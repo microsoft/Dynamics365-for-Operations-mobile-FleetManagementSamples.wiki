@@ -1,6 +1,6 @@
 The background color of the container (including page link buttons).
 
-Consider modifying the [color](container.color) attribute in the same container so that fonts overlaying the background color will appear appropriately.
+Consider modifying the [color](generic.color) attribute in the same container so that fonts overlaying the background color will appear appropriately.
 For example, if background is set to dark but the font is currently dark, then consider setting the color attribute to light.
 
 Note: if background is set to "theme", the theme color of the app will be used. These colors are listed in the top half of the table below (blue through black).
