@@ -56,12 +56,12 @@
 #### [[Design properties|Design properties]]
 * generic
     * [[padding|generic.padding]]
-* generic container
-    * [[allowScroll|container.allowScroll]]
-    * [[background|container.background]]
     * [[color|generic.color]]
     * [[fontSize|generic.fontSize]]
     * [[fontWeight|generic.fontWeight]]
+* generic container
+    * [[allowScroll|container.allowScroll]]
+    * [[background|container.background]]
     * [[itemBorder|container.itemBorder]]
     * [[items|container.items]]
 * block container
