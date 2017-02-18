@@ -43,5 +43,3 @@ Note: if background is set to "theme", the theme color of the app will be used. 
 #### example
 
 `{background: "lightGreen"}`
-
-![alt text][../images/reservations]
