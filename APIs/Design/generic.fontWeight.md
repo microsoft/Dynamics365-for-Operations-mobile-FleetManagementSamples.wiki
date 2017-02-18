@@ -1,4 +1,6 @@
-The font weight of a container. This carries through to the children of the container.
+The font weight of a container.
+
+This carries through to the children of the container.
 
 #### arguments
 
