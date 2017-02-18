@@ -59,6 +59,9 @@
 * generic container
     * [[allowScroll|container.allowScroll]]
     * [[background|container.background]]
+    * [[color|generic.color]]
+    * [[fontSize|generic.fontSize]]
+    * [[fontWeight|generic.fontWeight]]
     * [[itemBorder|container.itemBorder]]
     * [[items|container.items]]
 * block container
