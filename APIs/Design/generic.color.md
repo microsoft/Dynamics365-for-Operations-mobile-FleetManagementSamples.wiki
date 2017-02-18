@@ -1,6 +1,6 @@
 The foreground color of the container.
 
-This will modify the color of all headers, items, and labels within the container. Consider setting the [background color](container.background.md) at the same time as neccessary when setting this attribute.
+This will modify the color of all headers, items, and labels within the container. Consider setting the [background color](container.background) at the same time as neccessary when setting this attribute.
 
 Note: if background is set to "theme", the theme color of the app will be used. These colors are listed in the top half of the table below (blue through black).
 
