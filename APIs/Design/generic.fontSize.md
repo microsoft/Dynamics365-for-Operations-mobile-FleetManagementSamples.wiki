@@ -1,4 +1,6 @@
-The font size of a container. This carries through the children of the container and addjusts the line height accordingly.
+The font size of a container.
+
+This carries through the children of the container and adjusts the line height accordingly.
 
 #### arguments
 
