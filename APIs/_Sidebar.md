@@ -39,7 +39,7 @@
     * [[style|Navigation.style]]
     * [[showCount|Navigation.showCount]]
     * [[icon|Navigation.icon]]
-    * [[backgroundColor|Navigation.backgroundColor]]
+    * [[background|Navigation.background]]
     * [[navigation|Navigation.navigation]]
 
 #### [[Data wrapper|dataWrapper]]
