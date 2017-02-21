@@ -12,5 +12,9 @@ This operates the same way the [background](container.background) attribute oper
 
     {
         type:"Navigation",
-        backgroundColor:"positive"
+        backgroundColor:"negative"
     }
+
+The background color of the red delete button in the image below has the above sample properties.
+
+![sample image](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/detail%20page.PNG)
