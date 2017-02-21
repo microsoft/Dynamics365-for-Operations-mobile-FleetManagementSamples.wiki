@@ -47,4 +47,4 @@ In the image below, color was used to set the font color to light in the first h
 
 It was also used to modify the font color in the body below to "theme" which in this example is mediumDarkBlue.
 
-![sample image](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/detail%20page.PNG)
+![sample image](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/detail%20page.PNG)
