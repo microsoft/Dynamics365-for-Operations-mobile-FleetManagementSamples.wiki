@@ -48,4 +48,4 @@ The code above could, for example, assign the background of the pagelink icon ("
 
 In the image below, however, the background of the "group" containing the customer information and page link icons has a background color set to "theme" as do the items listed below ("Child Seat", etc.).
 
-![sample image](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/detail%20page.PNG)
+![sample image](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/detail%20page.PNG)
