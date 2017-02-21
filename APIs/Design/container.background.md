@@ -44,6 +44,6 @@ Note: if background is set to "theme", the theme color of the app will be used. 
 
 `{background: "theme"}`
 
-The code above would modify the group and the children of that group to have a background color that is the same as the application's theme. A sample screenshot below shows the background color of the first half set to the theme color of the app.
+The code above would modify the container and the children of that container to have a background color that is the same as the application's theme. A sample screenshot below shows the background color of the first half set to the theme color of the app.
 
 ![sample image](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/detail%20page.PNG)
