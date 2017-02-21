@@ -42,10 +42,8 @@ Note: if background is set to "theme", the theme color of the app will be used. 
 
 #### example
 
-`{background: "lightGreen"}`
+`{background: "theme"}`
 
-The code above could, for example, assign the background of the pagelink icon ("Complete") to be light green.
-
-In the image below, however, the background of the "group" containing the customer information and page link icons has a background color set to "theme" as do the items listed below ("Child Seat", etc.).
+The code above would modify the group and the children of that group to have a background color that is the same as the application's theme. A sample screenshot below shows the background color of the first half set to the theme color of the app.
 
 ![sample image](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/detail%20page.PNG)
