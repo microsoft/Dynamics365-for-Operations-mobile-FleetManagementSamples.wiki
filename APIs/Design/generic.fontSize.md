@@ -14,4 +14,4 @@ This carries through the children of the container and adjusts the line height a
 
 Font size can be modified for any group or control. The sample below shows various font sizes in the dark blue section ranging from x-small to large.
 
-[[detail_page.png]]
+![sample image](detail_page.png)
