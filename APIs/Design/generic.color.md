@@ -47,4 +47,4 @@ In the image below, color was used to set the font color to light in the first h
 
 It was also used to modify the font color in the body below to "theme" which in this example is mediumDarkBlue.
 
-![sample image](/APIs/Design/detail_page.png)
+![sample image](./APIs/Design/detail_page.png)
