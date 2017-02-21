@@ -43,3 +43,9 @@ Note: if background is set to "theme", the theme color of the app will be used. 
 #### example
 
 `{background: "lightGreen"}`
+
+The code above could, for example, assign the background of the pagelink icon ("Complete") to be light green.
+
+In the image below, however, the background of the "group" containing the customer information and page link icons has a background color set to "theme" as do the items listed below ("Child Seat", etc.).
+
+![sample image](detail_page.png)

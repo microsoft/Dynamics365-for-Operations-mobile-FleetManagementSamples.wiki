@@ -41,4 +41,10 @@ Note: if background is set to "theme", the theme color of the app will be used. 
 
 #### example
 
-`{color: "positive"}`
+`{color: "light"}`
+
+In the image below, color was used to set the font color to light in the first half of the screen.
+
+It was also used to modify the font color in the body below to "theme" which in this example is mediumDarkBlue.
+
+![sample image](detail_page.png)
