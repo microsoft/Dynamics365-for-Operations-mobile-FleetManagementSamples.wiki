@@ -28,7 +28,6 @@ Note: if background is set to "theme", the theme color of the app will be used. 
 | black          | #000000  |
 |                |          |
 | light          | #fff     |
-| positive       | #0078d7  |
 | dark           | #333333  |
 | neutral        | #555555  |
 | negative       | #D24726  |
