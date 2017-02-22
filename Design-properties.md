@@ -40,7 +40,11 @@ For properties which have a pre-defined list of possible values, the first value
 * All property values must be enclosed in double quotes, unless otherwise specified.
 
 # How to implement design features
-The code below is an example from the Fleet Management code. Specifically, it comes from getReservationDetailsDesign, a variable which specifies the design for the reservation details page. The code is commented to help highlight a few possible settings. Note that any design applied to a given container will also apply to all of the children. Additionally, once a control is created without any further children or items, the name as defined in controlNames only needs to be written in quotes (see FMCustomer_FullName below). However, if any customization will be applied to that control then the code must be blocked and written as FMCustomer_Image is written below with the "name" label.
+The code below is an example from the Fleet Management code. Specifically, it comes from getReservationDetailsDesign, a variable which specifies the design for the reservation details page. The code is commented to help highlight a few possibilities.
+
+Note that any design applied to a given container will also apply to all of the children.
+
+Once a control is created without any further children or items, the name (as defined in controlNames) only needs to be written in quotes (see FMCustomer_FullName below). However, if any customization will be applied to that control then the code must be blocked and written as FMCustomer_Image is written below with the "name" label.
 ```
 // Page root container
 "flexFlow":"column nowrap",
