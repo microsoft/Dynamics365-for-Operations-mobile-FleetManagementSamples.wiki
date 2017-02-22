@@ -38,3 +38,43 @@ For properties which have a pre-defined list of possible values, the first value
 * Generic properties can be applied to all component types.
 * All property names should not be enclosed in quotes.
 * All property values must be enclosed in double quotes, unless otherwise specified.
+
+# How to implement design features
+
+'
+// Page root container
+"flexFlow":"column nowrap",
+"items":[
+	// Upper third of page, contains 4 rows
+	{
+		"flexFlow":"column nowrap",
+		"background":"theme", // set background color to the theme color
+		"color":"light",	    // set the foreground (font) color to light
+		"fontSize":"small",
+		"border": "none",
+		"padding":"small",
+		"items":[
+			// Row 1/4 with customer image and name
+			{
+				"flexFlow":"row nowrap",
+				"alignItems":"center",
+				"justifyItems":"center",
+				"labelStyle":"hidden", // don’t show label for field
+				"fontSize":"large",
+				"fontWeight":"bold",
+				"items":[
+					{
+					// Customer image – since we’re modifying the imageStyle, etc. this code must be blocked and the “FMCustomer_Image” must be labelled with “name”
+						"name":"FMCustomer_Image",
+						"imageStyle":"circular",
+						height:3,
+						width:3
+					},
+					"FMCustomer_FullName", // don’t need to create a new object or use the “name” label if there is no customization
+				]
+			},
+// Row 2/4 with vehicle description
+. . .
+		}
+	}
+'
