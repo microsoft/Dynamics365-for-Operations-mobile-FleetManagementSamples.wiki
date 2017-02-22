@@ -53,7 +53,7 @@ Once a control is created without any further children or items, the name (as de
 	{
 		"flexFlow":"column nowrap",
 		"background":"theme", // set background color to the theme color
-		"color":"light",      // set the foreground (font) color to light
+		"color":"light",      // set the foreground (e.g. font) color to light
 		"fontSize":"small",
 		"border": "none",
 		"padding":"small",
