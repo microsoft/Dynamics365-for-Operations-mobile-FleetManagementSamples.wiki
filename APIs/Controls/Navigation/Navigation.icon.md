@@ -4,7 +4,7 @@ Determines the icon that is displayed in the Navigation control.
 
 * (string) the icon name
 
-    for a list of available icons see <http://ionicons.com/>
+    Here is a [list of available icons](http://ionicons.com/).
 
 #### example
 
