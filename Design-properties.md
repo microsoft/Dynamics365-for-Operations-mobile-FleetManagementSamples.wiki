@@ -64,13 +64,16 @@ For properties which have a pre-defined list of possible values, the first value
 				"fontWeight":"bold",
 				"items":[
 					{
-					// Customer image – since we’re modifying the imageStyle, etc. this code must be blocked and the “FMCustomer_Image” must be labelled with “name”
+					// Customer image – since we’re modifying the imageStyle, etc. this
+                                        // code must be blocked and the “FMCustomer_Image” must be labelled
+                                        // with “name”.
 						"name":"FMCustomer_Image",
 						"imageStyle":"circular",
 						height:3,
 						width:3
 					},
-					"FMCustomer_FullName", // don’t need to create a new object or use the “name” label if there is no customization
+					"FMCustomer_FullName", // don’t need to create a new object or use
+                                                               // the “name” label if there is no customization
 				]
 			},
 // Row 2/4 with vehicle description
