@@ -41,7 +41,7 @@ For properties which have a pre-defined list of possible values, the first value
 
 # How to implement design features
 
-`
+```
 // Page root container
 "flexFlow":"column nowrap",
 "items":[
@@ -77,4 +77,4 @@ For properties which have a pre-defined list of possible values, the first value
 . . .
 		}
 	}
-`
+```
