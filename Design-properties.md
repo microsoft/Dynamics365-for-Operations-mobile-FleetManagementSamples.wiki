@@ -91,4 +91,4 @@ The above code produces the customer image, customer name, font, background colo
 
 ![sample image](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/detail%20page.PNG)
 
-Click [here](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/API) to see a full list of the design options.
+Click [here](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/API) to see a full list of the design options (scroll down to Design properties on the side bar and click on any of the APIs to learn more).
