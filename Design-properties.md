@@ -40,7 +40,8 @@ For properties which have a pre-defined list of possible values, the first value
 * All property values must be enclosed in double quotes, unless otherwise specified.
 
 # How to implement design features
-The code below is an example from the Fleet Management code. Specifically, it comes from `getReservationDetailsDesign`, a variable which specifies the design for the reservation details page. The code is commented to help highlight a few possibilities.
+The code below is an example from the [Fleet Management code](/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/business_logic/FM.js)
+. Specifically, it comes from `getReservationDetailsDesign`, a variable which specifies the design for the reservation details page. The code is commented to help highlight a few possibilities.
 
 Note that any design applied to a given container will also apply to all of the children.
 
