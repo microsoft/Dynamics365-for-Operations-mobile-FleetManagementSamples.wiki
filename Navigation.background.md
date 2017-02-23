@@ -1,6 +1,6 @@
 The background color of the icon on the Navigation control.
 
-This operates the same way the [background](container.background) attribute operates but includes two additional colors: neutral and negative.
+This operates the same way the [background](container.background) attribute operates but includes two additional colors: _neutral_ and _negative._
 
 #### arguments
 
