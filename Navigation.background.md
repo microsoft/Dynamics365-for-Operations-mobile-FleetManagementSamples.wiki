@@ -12,7 +12,7 @@ This operates the same way the [background](container.background) attribute oper
 
     {
         type:"Navigation",
-        backgroundColor:"negative"
+        background:"negative"
     }
 
 The background color of the red delete button in the image below has the above sample properties. The green button is lightGreen and the gray button is neutral.
