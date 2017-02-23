@@ -1,12 +1,34 @@
 The background color of the icon on the Navigation control.
 
-This operates the same way the [background](container.background) attribute operates.
+This operates the same way the [background](container.background) attribute operates but includes two additional colors: neutral and negative.
 
 #### arguments
 
 * (string) a color 
 
-    _neutral, lightGreen, negative_
+| color name     | color    |
+|       ---      |  ---     |
+| theme          | see note |
+| blue           | #0078D7  |
+| pomegranate    | #911844  |
+| raspberry      | #8D398F  |
+| darkOrange     | #D24726  |
+| green          | #369F47  |
+| blueberry      | #17234E  |
+| grape          | #432158  |
+| lightBlue      | #5DB2FF  |
+| lightGreen     | #82BA00  |
+| pink           | #DC4FAD  |
+| teal           | #008299  |
+| mediumDarkBlue | #004B8B  |
+| cordovan       | #570000  |
+| darkCordovan   | #380000  |
+| black          | #000000  |
+|                |          |
+| light          | #fff     |
+| dark           | #333333  |
+| negative       | #D24726  |
+| neutral        | #555555  |
 
 #### example
 
