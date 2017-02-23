@@ -1,4 +1,4 @@
-The background color of the container (including page link buttons).
+The background color of the container (including [page link buttons](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/Navigation.background)).
 
 Consider modifying the [color](generic.color) attribute in the same container so that fonts overlaying the background color will appear appropriately.
 For example, if background is set to dark but the font is currently dark, then consider setting the color attribute to light.
