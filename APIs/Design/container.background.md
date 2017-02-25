@@ -9,27 +9,9 @@ Note: if background is set to "theme", the theme color of the app will be used. 
 
 * (string) a color
 
-| color name     | color    |
-|       ---      |  ---     |
-| theme          | see note |
-| blue           | #0078D7  |
-| pomegranate    | #911844  |
-| raspberry      | #8D398F  |
-| darkOrange     | #D24726  |
-| green          | #369F47  |
-| blueberry      | #17234E  |
-| grape          | #432158  |
-| lightBlue      | #5DB2FF  |
-| lightGreen     | #82BA00  |
-| pink           | #DC4FAD  |
-| teal           | #008299  |
-| mediumDarkBlue | #004B8B  |
-| cordovan       | #570000  |
-| darkCordovan   | #380000  |
-| black          | #000000  |
-|                |          |
-| light          | #fff     |
-| dark           | #333333  |
+The following colors are available. Also note that "theme" can be used instead to apply the app's theme color.
+
+![sample image](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/colors.PNG)
 
 #### example
 
