@@ -8,7 +8,7 @@ Note: if background is set to "theme", the theme color of the app will be used. 
 
 * (string) a color
 
-The following colors are available. Also note that "theme" can be used to use the app's theme color.
+The following colors are available. Also note that "theme" can be used instead to apply the app's theme color.
 
 ![sample image](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/colors.PNG)
 
