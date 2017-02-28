@@ -34,10 +34,4 @@ padding: "std",
 
        default                                         |        `hideArrow: "true"`
 :-----------------------------------------------------:|:----------------------------------------------:
-<img src="https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/expense_management_arrows.PNG" height="300">  | <img src="https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/expense_management.PNG" height="300">
-
-
-
-
-
-![](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/expense_management.PNG)
+<img src="https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/expense_management_arrows.PNG" height="500">  | <img src="https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/expense_management.PNG" height="500">
