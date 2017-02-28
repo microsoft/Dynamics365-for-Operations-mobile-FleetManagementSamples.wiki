@@ -29,6 +29,7 @@ There are four types of properties which can be set on a component. Those types 
 * container-specific 
 * item-specific 
 * control-specific
+* list-specific
 * generic (non-specific)
 	
 All properties are specified on a component in the same way (they are just key-value pairs specified on a component's JSON object). But which of the properties is applicable depends on the type of component the property is applied to.
