@@ -1,5 +1,7 @@
 Allows the arrows in a list to be hidden.
 
+Note that this only applies to a list and does not work on, for example, the header in the image below. The image below shows no arrows in the list containing "miscellaneous, car rental, hotel, gift certificates".
+
 #### arguments
 
 * (boolean) the flag
