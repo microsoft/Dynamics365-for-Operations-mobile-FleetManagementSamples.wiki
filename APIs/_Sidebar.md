@@ -64,7 +64,6 @@
     * [[background|container.background]]
     * [[itemBorder|container.itemBorder]]
     * [[items|container.items]]
-* block container
 * list container
     * [[hideArrow|list-container.hideArrow]]
 * flex container
