@@ -65,6 +65,8 @@
     * [[itemBorder|container.itemBorder]]
     * [[items|container.items]]
 * block container
+* list container
+    * [[allowArrow|list-container.allowArrow]]
 * flex container
     * [[flexFlow|flex-container.flexFlow]]
     * [[alignItems|flex-container.alignItems]]
