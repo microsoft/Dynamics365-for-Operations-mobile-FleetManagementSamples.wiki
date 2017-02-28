@@ -4,6 +4,8 @@ Note that if the list has `DetailsPageId`, `navigationHandler`, or `OnNavigate` 
 
 The images below show an example of first having the arrows for each card and then removing these arrows. The sample code shows how the arrow was removed.
 
+This property can only be added through the design files.
+
 #### arguments
 
 * (boolean) the flag
@@ -30,6 +32,6 @@ padding: "std",
             ...
 ```
 
-default                    |        `hideArrows: "true"`
+default                    |        `hideArrow: "true"`
 :-------------------------:|:-------------------------:
 ![](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/expense_management_arrows.PNG =250x)  |  ![](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/expense_management.PNG =250x)
