@@ -1,4 +1,4 @@
-Allows the arrows in a list to be hidden.
+Allows the arrows in a list of navigable items to be hidden.
 
 Note that if the list has `DetailsPageId` in the metadadata or if `navigationHandler` or `OnNavigate` is added via business logic then by default the arrows are present in each list row to show the user that the row is clickable. The arrow can be hidden by making hideArrow true for the list (but the rows in the list must be navigable as stated above).
 
