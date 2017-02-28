@@ -4,7 +4,7 @@ Note that if the list has `DetailsPageId`, `navigationHandler`, or `OnNavigate` 
 
 The images below show an example of first having the arrows for each card and then removing these arrows. The sample code shows how the arrow was removed.
 
-This property can only be added through the design files.
+This property can only be added through the design object.
 
 #### arguments
 
