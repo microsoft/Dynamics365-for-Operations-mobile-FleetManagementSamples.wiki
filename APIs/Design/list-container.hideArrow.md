@@ -1,6 +1,6 @@
 Allows the arrows in each row of a list to be hidden.
 
-Note that if the list has `DetailsPageId`, `navigationHandler`, or `OnNavigate` in the metadata then by default the arrows are present in each row of the list to show the user that the rows are clickable. The arrow can be hidden by making hideArrow true for the list.
+Note that if the list has `DetailsPageId`, `navigationHandler`, or `OnNavigate` in the metadata then by default the arrows are present in each row of the list to show that the rows are clickable. The arrow can be hidden by making hideArrow true for the list.
 
 The images below show an example of first having the arrows for each card and then removing these arrows. The sample code shows how the arrow was removed.
 
