@@ -8,7 +8,7 @@ any
 
 * (string) a Page or Action name
 
-    The name of the control that is boudn to the desired field.
+    The name of the control that is bound to the desired field.
 * (string) a control name
 
     The name of the unbound control to be bound.
