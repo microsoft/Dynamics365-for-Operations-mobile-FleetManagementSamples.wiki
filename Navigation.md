@@ -18,7 +18,7 @@ A navigation can include specifications for the:
     icon: "checkmark",
     "background": "lightGreen",
     target:"Complete-rental",
-},
+}
 ```
 
 The code above was used to create the light green button shown in the image below. The delete and edit buttons are also navigation controls.
