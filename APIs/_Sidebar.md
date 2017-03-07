@@ -36,14 +36,14 @@
     * [[imageStyle|Image.imageStyle]]
 * List
     * [[hideArrow|list-container.hideArrow]]
-* Navigation
+* [[Navigation|Navigation]]
     * [[label|Navigation.label]]
     * [[style|Navigation.style]]
     * [[showCount|Navigation.showCount]]
     * [[icon|Navigation.icon]]
     * [[background|Navigation.background]]
     * [[target|Navigation.target]]
-* [[Part|part]]
+* [[Part|Part]]
 
 #### [[Data wrapper|dataWrapper]]
 * [[getControlValue|dataWrapper.getControlValue]]
