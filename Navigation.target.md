@@ -8,5 +8,5 @@ The target to navigate to when the Navigation control is pressed.
 
     {
         type:"Navigation",
-        navigation:"All-reservations"
+        target:"All-reservations"
     }
