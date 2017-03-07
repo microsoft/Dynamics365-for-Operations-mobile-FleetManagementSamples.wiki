@@ -2,10 +2,6 @@ A part is a page within a page.
 
 A part must contain the title `"type":"Part"`, the target page, and the design that will be applied to that page.
 
-#### arguments
-
-* (string) "type": "Part"
-
 #### example
 
 ```
