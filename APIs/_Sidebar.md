@@ -42,7 +42,8 @@
     * [[showCount|Navigation.showCount]]
     * [[icon|Navigation.icon]]
     * [[background|Navigation.background]]
-    * [[navigation|Navigation.navigation]]
+    * [[target|Navigation.target]]
+* [[Part|part]]
 
 #### [[Data wrapper|dataWrapper]]
 * [[getControlValue|dataWrapper.getControlValue]]
@@ -75,7 +76,6 @@
 * items
     * [[flexSize|item.flexSize]]
     * [[border|item.border]]
-* [[part|part]]
 * reference control
     * [[name|control-reference.name]]
 * new control
