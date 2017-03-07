@@ -11,7 +11,6 @@ A navigation can include specifications for the:
 #### example
 
 ```
-// A light green button that has a check mark and says "Complete" and navigates to the complete rental page
 {
     "type":"Navigation",
     label: "Complete",
@@ -22,6 +21,6 @@ A navigation can include specifications for the:
 },
 ```
 
-An example of a page within a page can be seen in the image below. The section below the dark background is a page. This particular page contains a control called a Rentals Grid.
+The code above was used to create the light green button shown in the image below. The delete and edit buttons are also navigation controls.
 
-![sample image](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/reservations.PNG)
+![sample image](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/detail%20page.PNG)
