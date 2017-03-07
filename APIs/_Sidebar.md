@@ -75,6 +75,7 @@
 * items
     * [[flexSize|item.flexSize]]
     * [[border|item.border]]
+* part [[part|part]]
 * reference control
     * [[name|control-reference.name]]
 * new control
