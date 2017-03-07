@@ -12,6 +12,7 @@ A navigation can include specifications for the:
 
 ```
 {
+    // light green button
     "type":"Navigation",
     label: "Complete",
     style: "button",
@@ -21,6 +22,18 @@ A navigation can include specifications for the:
 }
 ```
 
-The code above was used to create the light green button shown in the image below. The delete and edit buttons are also navigation controls.
+```
+{
+    // Navigation to action for adding charge lines
+    // floating under the scroll-able lines list
+    "type":"Navigation",
+    label: "Add charge",
+    "icon":"plus",
+    target:"Add-charge",
+    "fontWeight":"bold",
+}
+```
+
+The code segments above were used to create the light green button and the "add charge" button shown in the image below. The delete and edit buttons are also navigation controls.
 
 ![sample image](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/detail%20page.PNG)
