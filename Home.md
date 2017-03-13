@@ -37,3 +37,5 @@ The business logic provides an extensibility layer to the mobile workspace to al
 * Business data
 * Offline-first business behaviors
 * Layout and style
+
+**Do not use any es6 features such as "let" statements in this file.**
