@@ -62,6 +62,7 @@
     * [[color|generic.color]]
     * [[fontSize|generic.fontSize]]
     * [[fontWeight|generic.fontWeight]]
+    * [[labelPosition|generic.labelPosition]]
 * generic container
     * [[allowScroll|container.allowScroll]]
     * [[background|container.background]]
