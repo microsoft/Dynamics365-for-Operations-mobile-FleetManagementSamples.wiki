@@ -63,6 +63,7 @@
     * [[fontSize|generic.fontSize]]
     * [[fontWeight|generic.fontWeight]]
     * [[labelPosition|generic.labelPosition]]
+    * [[border|generic.border]]
 * generic container
     * [[allowScroll|container.allowScroll]]
     * [[background|container.background]]
@@ -76,7 +77,6 @@
     * [[justifyItems|flex-container.justifyItems]]
 * items
     * [[flexSize|item.flexSize]]
-    * [[border|item.border]]
 * reference control
     * [[name|control-reference.name]]
 * new control
