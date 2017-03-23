@@ -40,6 +40,10 @@ For properties which have a pre-defined list of possible values, the first value
 * All property names should not be enclosed in quotes.
 * All property values must be enclosed in double quotes, unless otherwise specified.
 
+### Inheritance
+
+If color, font size, or font weight are applied to a control, all of the descendant controls will inherit the same property unless they are reassigned. If padding is applied to a control, it will be inherited by the item (non-container) descendants of the control. No other properties are inherited.
+
 # How to use design APIs
 The [Fleet Management business logic](/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/business_logic/FM.js) provides an example for how to specify design details. A modified segment of this code can be seen below. Specifically, it comes from `getReservationDetailsDesign`, a variable which specifies the design for the reservation details page. The code is commented to help highlight a few possibilities.
 
