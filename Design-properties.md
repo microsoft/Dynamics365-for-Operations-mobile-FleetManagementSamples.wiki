@@ -47,7 +47,7 @@ If color, font size, or font weight are applied to a control, all of the descend
 # How to use design APIs
 The [Fleet Management business logic](/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/business_logic/FM.js) provides an example for how to specify design details. A modified segment of this code can be seen below. Specifically, it comes from `getReservationDetailsDesign`, a variable which specifies the design for the reservation details page. The code is commented to help highlight a few possibilities.
 
-Note that any design applied to a given container will also apply to all of the children.
+Note that any color, font size, or font weight applied to a given control will also apply to all of the children. Padding will be applied to the non-container children. No other properties will be inherited. Containers include lists, pages, groups, and parts.
 
 Once a control is created without any further children or items, the name (as defined in `controlNames`) only needs to be written in quotes (see `FMCustomer_FullName` below). However, if any customization will be applied to that control then the code must be blocked and written as `FMCustomer_Image` is written below with the "name" label.
 ```
