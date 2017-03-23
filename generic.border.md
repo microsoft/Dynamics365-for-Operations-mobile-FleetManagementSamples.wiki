@@ -1,4 +1,4 @@
-The border behavior of the item.
+The border behavior of a control.
 
 #### arguments
 
