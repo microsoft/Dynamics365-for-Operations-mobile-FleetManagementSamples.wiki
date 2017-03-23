@@ -4,7 +4,7 @@ The border behavior of the item.
 
 * (string) an option
 
-    _solid, none_
+    _solid, none, left, right, top, bottom_
 
 #### example
 
