@@ -1,11 +1,11 @@
-#Getting started
+# Getting started
 
 Below you will find information on getting access to the Reservation management example mobile workspace.
 
 After you have gotten familiar with writing business logic, you can use the sidebar on the right to explore [[common Business Logic scenarios|Business logic scenarios]] and the [[API reference documentation|API]].
 
 
-#Reservation management example files
+# Reservation management example files
 
 These files are provided for you to use as development examples.
 
@@ -15,7 +15,7 @@ These files are provided for you to use as development examples.
 
 * The [Business logic file](#business-logic-file) contains many code examples for various capabilities that the mobile app provides.
 
-##Operations metadata project
+## Operations metadata project
 
 [Download the file](/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/raw/master/operations_metadata/FMMobile.axpp)
 
@@ -23,7 +23,7 @@ After downloading the file, open Visual Studio on your Operations development en
 
 You can verify the import and build was successful by logging into the web client for your development environment and seeing if the new menus for the imported forms appear under the Fleet Management area page.
 
-##Mobile workspace metadata 
+## Mobile workspace metadata 
 
 [Download the file (right-click > save as)](/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/raw/master/workspace/Reservation%20management.xml)
 
@@ -33,7 +33,7 @@ This file contains many Ids for the pages, actions, controls and data entities t
 
 This file contains many metadata descriptions for the pages, actions, controls and data entities that are used in the mobile workspace. You can inspect this xml file for debugging purposes to inspect the metadata, but do not manually modify any of the metadata in the file, as the metadata must correspond to the additional metadata that is stored in the AOS.
 
-##Business logic file
+## Business logic file
 
 [View the file](/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/business_logic/FM.js)
 
