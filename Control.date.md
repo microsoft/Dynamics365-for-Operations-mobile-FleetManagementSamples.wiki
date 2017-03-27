@@ -20,5 +20,10 @@ _style: DateOnly, TimeOnly_
 
 ```
 metadataService.configureControl(pageNames.ReservationDetails, controlNames.ReservationStartDate, { style: 'DateOnly', formatting: { month: 'long', day: 'numeric' }  });
+
+result: March 2
+
 metadataService.configureControl(pageNames.ReservationDetails, controlNames.ReservationEndDate, { style: 'TimeOnly' });
+
+result: 12:00:00 AM
 ```
