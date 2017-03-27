@@ -12,9 +12,11 @@ Style TimeOnly options: [Date.prototype.toLocaleTimeString()](https://developer.
 
 #### arguments
 
-* (string) the extended type
+* (string) style: "style"
+* (list) formatting: {options}
 
 _style: DateOnly, TimeOnly_
+_formatting: see links above_
 
 #### example
 
