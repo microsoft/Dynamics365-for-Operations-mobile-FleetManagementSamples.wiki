@@ -15,9 +15,9 @@ Style TimeOnly options: [Date.prototype.toLocaleTimeString()](https://developer.
 * (string) style: "style"
 * (list) formatting: { options }
 
-_style: DateOnly, TimeOnly_
+style: _DateOnly, TimeOnly_
 
-_formatting: see links above_
+formatting: _see links above_
 
 #### example
 
