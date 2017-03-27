@@ -2,12 +2,6 @@ Styles the date format in a field control.
 
 **Note:** if browser does not support `toLocaleString` with options then it will show the entire value.
 
-#### arguments
-
-* (string) the extended type
-
-_style: DateOnly, TimeOnly_
-
 For formatting options please visit [Date.prototype](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/prototype).
 
 Style "DateOnly" options: [Date.prototype.toLocaleDateString()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleDateString).
@@ -15,6 +9,12 @@ Style "DateOnly" options: [Date.prototype.toLocaleDateString()](https://develope
 No style options: [Date.prototype.toLocaleString()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleString).
 
 Style TimeOnly options: [Date.prototype.toLocaleTimeString()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleTimeString).
+
+#### arguments
+
+* (string) the extended type
+
+_style: DateOnly, TimeOnly_
 
 #### example
 
