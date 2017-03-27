@@ -14,7 +14,7 @@ For style TimeOnly Options visit [Date.prototype.toLocaleTimeString()](https://d
 
 * (string) the extended type
 
-style: _DateOnly, TimeOnly, MonthDate, DateMonth, MonthNameDate_
+_style: DateOnly, TimeOnly_
 
 #### example
 
