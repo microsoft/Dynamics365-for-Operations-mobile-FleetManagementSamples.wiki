@@ -30,4 +30,4 @@ result: 12:00:00 AM
 
 The image below shows the result of the code above.
 
-![](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/date.png)
+![date screenshot](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/date.png)
