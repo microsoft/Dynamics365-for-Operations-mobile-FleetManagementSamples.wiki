@@ -12,7 +12,7 @@ Style TimeOnly options: [Date.prototype.toLocaleTimeString()](https://developer.
 
 #### arguments
 
-* (string) style: "style"
+* (string) style: 'style'
 * (list) formatting: { options }
 
 style: _DateOnly, TimeOnly_
