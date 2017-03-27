@@ -10,9 +10,7 @@ Styles the date format in a field control.
 style: _DateOnly, TimeOnly_
 
 formatting: [DateOnly options](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleDateString),
-
 [no style options](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleString),
-
 [TimeOnly options](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleTimeString)
 
 #### example
