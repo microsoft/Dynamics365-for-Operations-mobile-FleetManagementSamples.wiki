@@ -30,6 +30,7 @@
     * [[boundField|Control.boundField]]    
     * [[hidden|Control.hidden]]
     * [[extType|Control.extType]]
+    * [[date|Control.date]]
 * Image
     * [[height|Image.height]]
     * [[width|Image.width]]
