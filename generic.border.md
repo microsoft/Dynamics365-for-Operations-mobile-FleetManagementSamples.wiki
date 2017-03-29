@@ -8,4 +8,4 @@ The border behavior of a control. This property will not be inherited by the chi
 
 #### example
 
-`{border: "none"}`
+`{border: "left"}`
