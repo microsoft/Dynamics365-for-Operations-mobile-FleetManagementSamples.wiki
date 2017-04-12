@@ -12,24 +12,24 @@ Allows modification of page instance properties and page data.
 
 #### example
 
-                metadataService.configurePage(pageNames.ReservationDetails, { onDataLoaded: handlers.configureReservationDetails_RentalStatusBehavior });
+    metadataService.configurePage(pageNames.ReservationDetails, { onDataLoaded: handlers.configureReservationDetails_RentalStatusBehavior });
 
-                // Update the visibility of Actions on the Reservation details Page based on the state of the Reservation
-		configureReservationDetails_RentalStatusBehavior: function (pageInstance, dataWrapper) {
-			var rentalState = dataWrapper.getControlValue(controlNames.ReservationState);
-			if (rentalState === "1" || rentalState == "0" /*Ready for pickup or New*/) {
-				pageInstance.getAction(actionNames.ReservationDelete).hidden = false;
-				pageInstance.getAction(actionNames.ReservationEdit).hidden = false;
-				pageInstance.getAction(actionNames.ReservationChargeAdd).hidden = false;
-				pageInstance.getAction(actionNames.ReservationStart).hidden = false;
-			}
-			else if (rentalState === "2" /*In progress*/) {
-				pageInstance.getAction(actionNames.ReservationComplete).hidden = false;
-			}
-			else if (rentalState === "3" /*Complete*/) {
-				pageInstance.getAction(actionNames.ReservationDelete).hidden = false;
-			}
-		},
+    // Update the visibility of Actions on the Reservation details Page based on the state of the Reservation
+	configureReservationDetails_RentalStatusBehavior: function (pageInstance, dataWrapper) {
+	        var rentalState = dataWrapper.getControlValue(controlNames.ReservationState);
+		if (rentalState === "1" || rentalState == "0" /*Ready for pickup or New*/) {
+			pageInstance.getAction(actionNames.ReservationDelete).hidden = false;
+			pageInstance.getAction(actionNames.ReservationEdit).hidden = false;
+			pageInstance.getAction(actionNames.ReservationChargeAdd).hidden = false;
+			pageInstance.getAction(actionNames.ReservationStart).hidden = false;
+		}
+		else if (rentalState === "2" /*In progress*/) {
+			pageInstance.getAction(actionNames.ReservationComplete).hidden = false;
+		}
+		else if (rentalState === "3" /*Complete*/) {
+			pageInstance.getAction(actionNames.ReservationDelete).hidden = false;
+		}
+	},
 
 #### v1.2.2 
 
