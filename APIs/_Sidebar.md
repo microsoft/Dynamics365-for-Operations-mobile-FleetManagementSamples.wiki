@@ -23,19 +23,19 @@
 * [[onDataLoaded|Page.onDataLoaded]]
 
 #### Page Class 
-* [[getAction|pageClass.getAction]]
-* [[getConrol|pageClass.getConrol]]
+* [[getAction|page.getAction]]
+* [[getConrol|page.getConrol]]
 
 #### Workspace metadata properties
 * [[the design property|Design properties]]
 
 #### [[Control Class|controlClass]]
-   #### Properties
-        * [[hidden|controlClass.hidden]]
-   #### Methods
-        * [[isEditable|controlClass.isEditable]]
-        * [[applyDesign|controlClass.applyDesign]]
-        * [[getDesign|controlClass.getDesign]]
+* Properties
+* [[hidden|control.hidden]]
+* Methods
+* [[isEditable|controlClass.isEditable]]
+* [[applyDesign|control.applyDesign]]
+* [[getDesign|control.getDesign]]
 
 #### Control metadata properties
 * Any
