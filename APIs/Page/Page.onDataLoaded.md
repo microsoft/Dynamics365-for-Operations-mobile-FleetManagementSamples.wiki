@@ -8,7 +8,7 @@ Allows modification of page instance properties and page data.
 
 * (function) a handler
 
-    The function to execute when the Page data is loaded. The function will be passed an instance of a [[page|pageClass]] and an instance of a [[dataWrapper|dataWrapper]].
+    The function to execute when the Page data is loaded. The function will be passed an instance of a [[page class|pageClass]] and an instance of a [[dataWrapper|dataWrapper]].
 
 #### v1.2.2 
 
