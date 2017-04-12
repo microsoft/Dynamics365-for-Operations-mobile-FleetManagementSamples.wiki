@@ -22,6 +22,10 @@
 * [[the design property|Design properties]]
 * [[onDataLoaded|Page.onDataLoaded]]
 
+#### Page instance properties 
+* [[getAction|Page.getAction]]
+* [[getConrol|Page.getConrol]]
+
 #### Workspace metadata properties
 * [[the design property|Design properties]]
 
