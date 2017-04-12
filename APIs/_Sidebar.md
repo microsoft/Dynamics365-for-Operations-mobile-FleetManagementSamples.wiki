@@ -31,11 +31,11 @@
 
 #### [[Control Class|controlClass]]
 * Properties
-* [[hidden|control.hidden]]
+    * [[hidden|control.hidden]]
 * Methods
-* [[isEditable|controlClass.isEditable]]
-* [[applyDesign|control.applyDesign]]
-* [[getDesign|control.getDesign]]
+    * [[isEditable|control.isEditable]]
+    * [[applyDesign|control.applyDesign]]
+    * [[getDesign|control.getDesign]]
 
 #### Control metadata properties
 * Any
