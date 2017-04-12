@@ -29,7 +29,7 @@
 #### Workspace metadata properties
 * [[the design property|Design properties]]
 
-#### [[Control instance properties|ControlInstanceProperties]]
+#### [[Control instance properties|controlInstanceProperties]]
 * [[getHidden|Control.getHidden]]
 * [[setHidden|Control.setHidden]]
 * [[isEditable|Control.isEditable]]
