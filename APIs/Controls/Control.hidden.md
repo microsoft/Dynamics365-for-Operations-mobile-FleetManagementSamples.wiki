@@ -1,15 +1,9 @@
-Hides the specified control so that it does not appear.
+Specifies whether the control is visible or hidden. 
 
-*controlType*
+#### example1: Get Hidden property of the control
 
-any
+var isControlVisible = pageInstance.getAction('Complete').hidden;
 
-#### arguments
+#### example2: Set Hidden property of the control
 
-* (boolean) a flag
-
-    If set to true, the control is hidden. 
-
-#### example
-
-`metadataService.configureControl('All-Customers', 'FMCustomer_RecId', { hidden: true });`
+pageInstance.getAction('Complete').hidden = false;
