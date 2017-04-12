@@ -7,7 +7,7 @@ Gets control instance for the specified control name, from the page instance.
 
 #### returns
 
-* (object) an [[Control instance properties|ControlInstanceProperties]]
+* (object) an [[Control Class|ControlClass]]
 
     An instance of control in UI.
 
