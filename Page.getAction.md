@@ -3,7 +3,8 @@ Gets control instance for the specified action name, from the page instance.
 #### arguments
 
 * (string) action name 
-    The name of the action.
+    
+   The name of the action.
 
 #### returns
 
