@@ -1,12 +1,16 @@
-This function is used to get hold of the control instance from the page instance. Once control instance is available, you can use control instance APIs to modify the instance properties, which are reflected immediately in the UI.
+Gets control instance for the specified control name, from the page instance.
 
 #### arguments
 
-* (function) get
+* (string) control name 
+    The name of the control.
 
-    Get function to use to get hold of the control instance from the parent page instance. The function will be passed control name.
+#### returns
+
+* (object) an [[Control instance properties|ControlInstanceProperties]]
+
+    An instance of control in UI.
 
 #### example
 
     var chargeTypeControl = pageInstance.getAction('FMRentalCharge_ChargeType');
-    chargeType.applyDesign({ color: 'pomegranate', fontWeight: 'bold' });
