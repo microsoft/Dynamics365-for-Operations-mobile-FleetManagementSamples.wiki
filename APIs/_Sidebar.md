@@ -33,6 +33,8 @@
 * [[getHidden|Control.getHidden]]
 * [[setHidden|Control.setHidden]]
 * [[isEditable|Control.isEditable]]
+* [[applyDesign|Control.applyDesign]]
+* [[getDesign|Control.getDesign]]
 
 #### Control metadata properties
 * Any
