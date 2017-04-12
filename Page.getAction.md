@@ -1,11 +1,11 @@
-This function is used to get hold of the action instance from the page instance. Once action instance is retrieved, you can use APIs available for action to modify the instance properties. Action instance properties set are reflected in the UI.
-
+This function is used to get hold of the corresponding control instance of an action, from the parent page instance. Control instance APIs can be used to change properties of the action, which are reflected immediately in the UI.
 #### arguments
 
 * (function) get
 
-    Get function to use to get hold of the action instance from the parent page instance. The function will be passed action name.
+    Get function to use to get hold of the corresponding control instance of an action, from the parent page. The function will be passed action name.
 
 #### example
 
-    pageInstance.getAction('Complete').hidden = false;
+    var actionControl = pageInstance.getAction('Complete');
+    actionControl.setHidden(true);
