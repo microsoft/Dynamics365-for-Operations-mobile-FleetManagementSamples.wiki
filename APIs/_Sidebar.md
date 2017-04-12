@@ -29,6 +29,13 @@
 #### Workspace metadata properties
 * [[the design property|Design properties]]
 
+#### Control instance properties 
+* [[getHidden|Control.getHidden]]
+* [[setHidden|Control.setHidden]]
+* [[getDesign|Control.getDesign]]
+* [[applyDesign|Control.applyDesign]]
+* [[isEditable|Control.isEditable]]
+
 #### Control metadata properties
 * Any
     * [[boundField|Control.boundField]]    
