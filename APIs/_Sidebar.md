@@ -22,7 +22,7 @@
 * [[the design property|Design properties]]
 * [[onDataLoaded|Page.onDataLoaded]]
 
-#### Page Class 
+#### [[Page Class|pageClass]] 
 * [[getAction|page.getAction]]
 * [[getConrol|page.getConrol]]
 
