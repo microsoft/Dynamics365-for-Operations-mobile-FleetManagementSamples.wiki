@@ -10,7 +10,7 @@ Allows modification of page instance properties and page data.
 
         function dataLoadedHandler(pageInstance, dataWrapper) {}
 
-    The function to execute when the Page data is loaded. The function will be passed an instance of a [[page class|pageClass]] and an instance of a [[dataWrapper|dataWrapper]]. 
+    The function to execute when the Page data is loaded. The function will be passed an instance of a [[page class|page-Class]] and an instance of a [[dataWrapper|dataWrapper]]. 
 
 #### example: updating visibility of actions on a page based on the record
 
