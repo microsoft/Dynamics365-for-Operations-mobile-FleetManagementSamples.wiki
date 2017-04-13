@@ -8,10 +8,10 @@ Gets control instance for the specified action name, from the page instance.
 
 #### returns
 
-* (object) an [[Control Class|control-Class]]
+* (object) a [[Control Class|control-Class]]
 
     An instance of control in UI.
 
 #### example
 
-    var actionControl = pageInstance.getAction('Complete');
+        var actionControl = pageInstance.getAction('Complete');
