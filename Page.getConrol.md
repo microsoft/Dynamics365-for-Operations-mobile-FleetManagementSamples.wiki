@@ -3,7 +3,8 @@ Gets control instance for the specified control name, from the page instance.
 #### arguments
 
 * (string) control name 
-    The name of the control.
+    
+   The name of the control.
 
 #### returns
 
