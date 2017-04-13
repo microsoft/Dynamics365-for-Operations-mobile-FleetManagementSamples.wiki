@@ -29,7 +29,7 @@
 #### Workspace metadata properties
 * [[the design property|Design properties]]
 
-#### [[Control Class|controlClass]]
+#### [[Control Class|control-class]]
 * Properties
     * [[hidden|control.hidden]]
 * Methods
