@@ -8,7 +8,7 @@ Allows modification of page instance properties and page data.
 
 * (function) a handler
 
-    function dataLoadedHandler(pageInstance, dataWrapper) {}
+        function dataLoadedHandler(pageInstance, dataWrapper) {}
 
     The function to execute when the Page data is loaded. The function will be passed an instance of a [[page class|pageClass]] and an instance of a [[dataWrapper|dataWrapper]]. 
 
