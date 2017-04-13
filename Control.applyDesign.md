@@ -2,7 +2,7 @@ Sets design property for the control instance.
 
 #### arguments
 
-* (Object) an [[Design properties|Design properties]]
+* (Object) a [[Design properties|Design properties]]
 
 #### example
 
