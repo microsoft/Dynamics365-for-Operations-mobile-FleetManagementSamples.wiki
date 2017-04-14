@@ -56,6 +56,7 @@
     * [[icon|Navigation.icon]]
     * [[background|Navigation.background]]
     * [[target|Navigation.target]]
+    * [[iconSize|Navigtion.iconSize]]
 * [[Part|Part]]
 
 #### [[Data wrapper|dataWrapper]]
