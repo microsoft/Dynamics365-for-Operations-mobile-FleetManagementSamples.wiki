@@ -6,10 +6,10 @@ Determines the size of the icon that is displayed in the Navigation control.
 
 #### example
 
-    ```javascript
-    {
-        type:"Navigation",
-        icon:"Checkmark",
-        iconSize: 3
-    }
-    ```
+```javascript
+{
+    type:"Navigation",
+    icon:"Checkmark",
+    iconSize: 3
+}
+```
