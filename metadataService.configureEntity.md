@@ -1,4 +1,4 @@
-Configuring an Entity allows specifying or overriding certain behaviors specific to the Entity.
+Configuring an entity allows specifying or overriding certain behaviors specific to the entity.
 
 When using `reconciledState` as in the example below, the following values apply:
 
