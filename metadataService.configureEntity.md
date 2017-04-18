@@ -1,6 +1,6 @@
 Configuring an entity allows specifying or overriding certain behaviors specific to the entity.
 
-When using `reconciledState` as in the example below, the following values apply:
+Note: when using `reconciledState` as in the example below, the following values apply:
 
 **1** : fetched, the data has been fetched from the source
 
