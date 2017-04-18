@@ -2,13 +2,13 @@ Configuring an entity allows specifying or overriding certain behaviors specific
 
 When using `reconciledState` as in the example below, the following values apply:
 
-*1*: fetched, the data has been fetched from the source
+**1** : fetched, the data has been fetched from the source
 
-*2*: uncommitted, the data has been changed but not been committed to the source.
+**2** : uncommitted, the data has been changed but not been committed to the source.
 
-*3*: committed, the data has been changed and committed to the source
+**3** : committed, the data has been changed and committed to the source
 
-*4*: discarded, the uncommitted changes are being discarded
+**4** : discarded, the uncommitted changes are being discarded
 
 #### arguments
 
