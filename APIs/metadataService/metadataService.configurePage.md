@@ -13,5 +13,5 @@ Configuring a Page allows specifying or overriding certain behaviors specific to
 #### example
 
 ```javascript
-metadataService.configurePage('Reservation-details', {/// properties to set});
+metadataService.configurePage('Reservation-details', { /*properties to set*/ });
 ```
