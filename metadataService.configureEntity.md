@@ -9,7 +9,7 @@ When using `reconciledState` as in the example below, the following values apply
 
 #### arguments
 
-* (string) an Entity name
+* (string) an entity name
 
     The entity (e.g. FMCustomer)
 
