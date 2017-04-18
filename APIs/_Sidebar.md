@@ -4,6 +4,7 @@
 * [[addLink|metadataService.addLink]]
 * [[configureAction|metadataService.configureAction]]        
 * [[configureControl|metadataService.configureControl]]
+* [[configureEntity|metadataService.configureEntity]]
 * [[configureLookup|metadataService.configureLookup]]
 * [[configurePage|metadataService.configurePage]]
 * [[configureWorkspace|metadataService.configureWorkspace]]
