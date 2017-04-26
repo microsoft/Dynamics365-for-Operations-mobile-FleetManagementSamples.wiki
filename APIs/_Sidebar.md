@@ -1,6 +1,6 @@
 [[Home|Home]]
 
-#### metadataService
+# metadataService
 * [[addLink|metadataService.addLink]]
 * [[configureAction|metadataService.configureAction]]        
 * [[configureControl|metadataService.configureControl]]
@@ -13,22 +13,36 @@
 * [[findTask|metadataService.findTask]]
 * [[hideNavigation|metadataService.hideNavigation]]  
 
-#### Action metadata properties
+# dataService
+* [[getEntityData|dataService.getEntityData]]
+* [[setFieldUpdater|dataService.setFieldUpdater]]
+
+# [[Entity Data wrapper|entityDataWrapper]]
+* [[getPropertyValue|entityDataWrapper.getPropertyValue]]
+
+# [[Data wrapper|dataWrapper]]
+* [[getControlValue|dataWrapper.getControlValue]]
+* [[setControlValue|dataWrapper.setControlValue]]
+
+# Workspace
+#### metadata
+* [[the design property|Design properties]]
+
+# Action
+#### metadata
 * [[sourcePage|Action.sourcePage]]
 * [[isIdempotent|Action.isIdempotent]]
 * [[visible|Action.visible]]
 * [[onComplete|Action.onComplete]]
 
-#### Page metadata properties 
+# Page 
+#### metadata
 * [[the design property|Design properties]]
 * [[onDataLoaded|Page.onDataLoaded]]
 
-#### [[Page Class|page-Class]] 
+#### [[Base|page-Class]] 
 * [[getAction|page.getAction]]
 * [[getConrol|page.getConrol]]
-
-#### Workspace metadata properties
-* [[the design property|Design properties]]
 
 # Control  
 #### [[Base|control-class]]
@@ -43,7 +57,7 @@
 * Methods
     * [[getEditableValue|field.getEditableValue]]
 
-#### Control metadata properties
+#### metadata
 * Any
     * [[boundField|Control.boundField]]    
     * [[hidden|Control.hidden]]
@@ -65,18 +79,7 @@
     * [[iconSize|Navigtion.iconSize]]
 * [[Part|Part]]
 
-#### [[Data wrapper|dataWrapper]]
-* [[getControlValue|dataWrapper.getControlValue]]
-* [[setControlValue|dataWrapper.setControlValue]]
-
-#### dataService
-* [[getEntityData|dataService.getEntityData]]
-* [[setFieldUpdater|dataService.setFieldUpdater]]
-
-#### [[Entity Data wrapper|entityDataWrapper]]
-* [[getPropertyValue|entityDataWrapper.getPropertyValue]]
-
-#### [[Design properties|Design properties]]
+# [[Design properties|Design properties]]
 * generic
     * [[padding|generic.padding]]
     * [[color|generic.color]]
