@@ -42,7 +42,6 @@
 #### [[Field|field-class]]
 * Methods
     * [[getEditableValue|field.getEditableValue]]
-    * [[setEditableValue|field.setEditableValue]]
 
 #### Control metadata properties
 * Any
