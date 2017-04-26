@@ -49,17 +49,6 @@
 * [[getConrol|page.getConrol]]
 
 # Control  
-#### [[Base|control-class]]
-* Properties
-    * [[hidden|control.hidden]]
-* Methods
-    * [[isEditable|control.isEditable]]
-    * [[applyDesign|control.applyDesign]]
-    * [[getDesign|control.getDesign]]
-
-> [[Field|field-class]]
-* Methods
-    * [[getEditableValue|field.getEditableValue]]
 
 #### metadata
 * Any
@@ -82,6 +71,19 @@
     * [[target|Navigation.target]]
     * [[iconSize|Navigtion.iconSize]]
 * [[Part|Part]]
+
+
+#### [[Base|control-class]]
+* Properties
+    * [[hidden|control.hidden]]
+* Methods
+    * [[isEditable|control.isEditable]]
+    * [[applyDesign|control.applyDesign]]
+    * [[getDesign|control.getDesign]]
+
+#### [[Field|field-class]]
+* Methods
+    * [[getEditableValue|field.getEditableValue]]
 
 ***
 
