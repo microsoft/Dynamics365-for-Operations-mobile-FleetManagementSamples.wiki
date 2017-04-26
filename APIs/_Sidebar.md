@@ -13,6 +13,8 @@
 * [[findTask|metadataService.findTask]]
 * [[hideNavigation|metadataService.hideNavigation]]  
 
+***
+
 # dataService
 * [[getEntityData|dataService.getEntityData]]
 * [[setFieldUpdater|dataService.setFieldUpdater]]
@@ -23,6 +25,8 @@
 # [[Data wrapper|dataWrapper]]
 * [[getControlValue|dataWrapper.getControlValue]]
 * [[setControlValue|dataWrapper.setControlValue]]
+
+***
 
 # Workspace
 #### metadata
@@ -53,7 +57,7 @@
     * [[applyDesign|control.applyDesign]]
     * [[getDesign|control.getDesign]]
 
-#### [[Field|field-class]]
+> [[Field|field-class]]
 * Methods
     * [[getEditableValue|field.getEditableValue]]
 
@@ -78,6 +82,8 @@
     * [[target|Navigation.target]]
     * [[iconSize|Navigtion.iconSize]]
 * [[Part|Part]]
+
+***
 
 # [[Design properties|Design properties]]
 * generic
