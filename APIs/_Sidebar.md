@@ -30,13 +30,19 @@
 #### Workspace metadata properties
 * [[the design property|Design properties]]
 
-#### [[Control Class|control-class]]
+### Control 
+#### [[Base|control-class]]
 * Properties
     * [[hidden|control.hidden]]
 * Methods
     * [[isEditable|control.isEditable]]
     * [[applyDesign|control.applyDesign]]
     * [[getDesign|control.getDesign]]
+
+#### [[Field|field-class]]
+* Methods
+    * [[getEditableValue|field.getEditableValue]]
+    * [[setEditableValue|field.setEditableValue]]
 
 #### Control metadata properties
 * Any
