@@ -14,7 +14,9 @@ The following colors are available. Also note that "theme" can be used instead t
 
 #### example
 
-`{color: "light"}`
+```javascript
+{color: "light"}
+```
 
 In the image below, color was used to set the font color to light in the first half of the screen.
 
