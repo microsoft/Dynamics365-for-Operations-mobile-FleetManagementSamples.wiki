@@ -46,7 +46,7 @@
 
 #### [[Base|page-Class]] 
 * [[getAction|page.getAction]]
-* [[getConrol|page.getConrol]]
+* [[getControl|page.getConrol]]
 
 # Control  
 
