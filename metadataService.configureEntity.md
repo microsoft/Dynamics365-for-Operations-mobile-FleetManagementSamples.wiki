@@ -1,6 +1,6 @@
 Configuring an entity allows specifying or overriding certain behaviors specific to the entity.
 
-**Note:** when using `reconciledState` as in the example below, the following values apply:
+**Note:** when using the enum `reconciledState` as in the example below, the following values apply:
 
 **1** : fetched, the data has been fetched from the source
 
@@ -14,7 +14,7 @@ Configuring an entity allows specifying or overriding certain behaviors specific
 
 * (string) an entity name
 
-    The entity (e.g. FMCustomer)
+    (e.g. FMCustomer)
 
 * {object} properties
 
@@ -26,16 +26,15 @@ Configuring an entity allows specifying or overriding certain behaviors specific
 /* The following code could be inserted into the appInit in the business logic */
 
 /* When offline, reconcile customer name */
-var entityEval = function (dataWrapper, reconciledState) {
+var FMCustomerReconciliationHandler = function (dataWrapper, reconciledState) {
     if (!dataWrapper) return;
     if (reconciledState === 2) {
         var firstName = dataWrapper.get("FirstName");
         var lastName = dataWrapper.get("LastName");
         if (firstName && lastName) {
             dataWrapper.set("fullName", firstName + " " + lastName);
-            dataWrapper.set("FullName", firstName + " " + lastName);
         }
     }
 }
-metadataService.configureEntity("FMCustomer", { onReconcile: entityEval });
+metadataService.configureEntity("FMCustomer", { onReconcile: FMCustomerReconciliationHandler});
 ```
