@@ -26,6 +26,12 @@
 * [[getControlValue|dataWrapper.getControlValue]]
 * [[setControlValue|dataWrapper.setControlValue]]
 
+# [[Reconciliation data wrapper|reconciliationDataWrapper]]
+* [[get|reconciliationDataWrapper.get]]
+* [[set|reconciliationDataWrapper.set]]
+* [[expand|reconciliationDataWrapper.expand]]
+* [[setState|reconciliationDataWrapper.setState]]
+
 ***
 
 # Workspace
