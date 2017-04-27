@@ -14,7 +14,7 @@ Configuring an entity allows specifying or overriding certain behaviors specific
 
 * (string) an entity name
 
-    (e.g. FMCustomer)
+    e.g. FMCustomer
 
 * {object} properties
 
