@@ -6,7 +6,7 @@ This event is fired during reconciliation and allows modification of a given ent
 
         ReconciliationHandler = function (dataWrapper, reconciledState) {}
 
-    The function to execute when the Page data is loaded. The function will be passed an instance of a [[reconciliationDataWrapper|reconciliationDataWrapper]] and an enum value for the reconciled state.
+    The function to execute when the Page data is loaded. The function will be passed an instance of an entity and an enum value for the reconciled state.
 
 **Note:** when using the enum `reconciledState` as in the example below, the following values apply:
 
