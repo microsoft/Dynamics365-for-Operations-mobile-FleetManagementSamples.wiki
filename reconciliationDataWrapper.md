@@ -6,7 +6,7 @@ This event is fired during reconciliation and allows modification of a given ent
 
         ReconciliationHandler = function (dataWrapper, reconciledState) {}
 
-    The function to execute when the Page data is loaded. The function will be passed an instance of a [[reconciliationDataWrapper|reconciliationDataWrapper]] and an enum value for the reconciled state. Possible values can be found [here](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/metadataService.configureEntity). 
+    The function to execute when the Page data is loaded. The function will be passed an instance of a [[reconciliationDataWrapper|reconciliationDataWrapper]] and an enum value for the [reconciled state](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/metadataService.configureEntity). 
 
 #### example: reconcile customer name
 
