@@ -1,12 +1,14 @@
-This event is fired during reconciliation and allows modification of a given entity.
+This event is fired during reconciliation and allows modification of a given entity. It is passed in as an argument to [configureEntity](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/metadataService.configureEntity).
+
+```javascript
+ReconciliationHandler = function (dataWrapper, reconciledState) {}
+```
 
 #### arguments
 
-* (function) a handler
+* (any) an entity going through reconciliation
 
-        ReconciliationHandler = function (dataWrapper, reconciledState) {}
-
-    The function to execute when the Page data is loaded. The function will be passed an instance of an entity and an enum value for the reconciled state.
+* (enum value) reconciled state of the entity
 
 **Note:** when using the enum `reconciledState` as in the example below, the following values apply:
 
