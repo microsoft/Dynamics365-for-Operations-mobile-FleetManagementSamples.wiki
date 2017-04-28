@@ -30,7 +30,7 @@
 * [[get|reconciliationDataWrapper.get]]
 * [[set|reconciliationDataWrapper.set]]
 * [[expand|reconciliationDataWrapper.expand]]
-* [[setState|reconciliationDataWrapper.setState]]
+* [[getState|reconciliationDataWrapper.getState]]
 
 ***
 
