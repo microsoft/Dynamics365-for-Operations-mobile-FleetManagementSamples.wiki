@@ -4,3 +4,4 @@ This represents the run-time instance of a field.
 
 * Methods
     * [[getEditableValue|field.getEditableValue]]
+    * [[setEditableValue|field.setEditableValue]]
