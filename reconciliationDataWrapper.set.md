@@ -1,16 +1,16 @@
-This event is fired after the Page's data has been refreshed or fetched for the first time. 
-
-Allows modification of page instance properties and page data.
+Allows a property of an entity to be set to a given value during reconciliation.
 
 #### arguments
 
-* (function) a handler
+* (string) entity property
 
-        ReconciliationHandler = function (dataWrapper, reconciledState) {}
+        property on the entity to be set during reconciliation
 
-    The function to execute when the customer entity is reconciled. The function will be passed an instance of a [[reconciliationDataWrapper|reconciliationDataWrapper]] and an instance of an enum value for the reconciled state which can be read about [here](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/metadataService.configureEntity). 
+* (any) value for entity property
 
-#### example: when offline, reconcile customer name.
+        value to set on the property given
+
+#### example: reconcile customer name
 
 ```javascript
 var FMCustomerReconciliationHandler = function (dataWrapper, reconciledState) {
@@ -24,7 +24,5 @@ var FMCustomerReconciliationHandler = function (dataWrapper, reconciledState) {
     }
 }
 ```
-
-    metadataService.configurePage(pageNames.ReservationDetails, { onDataLoaded: handlers.configureReservationDetails_RentalStatusBehavior });
 
 
