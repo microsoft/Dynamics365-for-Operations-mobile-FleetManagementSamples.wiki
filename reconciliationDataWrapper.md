@@ -4,12 +4,6 @@ The reconciliation handler is fired during reconciliation and allows modificatio
 ReconciliationHandler = function (dataWrapper, reconciledState) {}
 ```
 
-reconciliationDataWrapper has four APIs:
-* [get](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/reconciliationDataWrapper.get)
-* [set](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/reconciliationDataWrapper.set)
-* [expand](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/reconciliationDataWrapper.expand)
-* [getState](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/reconciliationDataWrapper.getState)
-
 #### arguments
 
 * (any) an entity going through reconciliation
@@ -22,6 +16,12 @@ reconciliationDataWrapper has four APIs:
 * **2** : uncommitted, the data has been changed but not been committed to the source.
 * **3** : committed, the data has been changed and committed to the source
 * **4** : discarded, the uncommitted changes are being discarded
+
+The reconciliation data wrapper has four APIs:
+* [get](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/reconciliationDataWrapper.get)
+* [set](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/reconciliationDataWrapper.set)
+* [expand](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/reconciliationDataWrapper.expand)
+* [getState](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/reconciliationDataWrapper.getState)
 
 #### example: reconcile customer name
 
