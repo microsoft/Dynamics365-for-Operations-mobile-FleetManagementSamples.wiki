@@ -1,4 +1,4 @@
-This event is fired during reconciliation and allows modification of a given entity. It is passed in as an argument to [configureEntity](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/metadataService.configureEntity).
+Fired during reconciliation and allows modification of a given entity. It is passed in as an argument to [configureEntity](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/metadataService.configureEntity).
 
 ```javascript
 ReconciliationHandler = function (dataWrapper, reconciledState) {}
