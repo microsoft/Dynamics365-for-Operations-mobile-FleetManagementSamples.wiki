@@ -3,5 +3,10 @@
 This represents the run-time instance of a field.
 
 * Methods
-    * [[getEditableValue|field.getEditableValue]]
-    * [[setEditableValue|field.setEditableValue]]
+    * [[getValue()|field.getValue]]
+    * [[getEditableValue()|field.getEditableValue]]
+    * [[setEditableValue(value)|field.setEditableValue]]
+    * [[hasUnwrapText()|field.getValue]]
+    * [[getEntityRef()|field.getValue]]
+    * [[hasRefLink()|field.getValue]]
+    * [[getRefLink()|field.getRefLink]]
