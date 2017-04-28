@@ -1,26 +1,14 @@
 Configuring an entity allows specifying or overriding certain behaviors specific to the entity.
 
-**Note:** when using the enum `reconciledState` as in the example below, the following values apply:
-
-**1** : fetched, the data has been fetched from the source
-
-**2** : uncommitted, the data has been changed but not been committed to the source.
-
-**3** : committed, the data has been changed and committed to the source
-
-**4** : discarded, the uncommitted changes are being discarded
-
 #### arguments
 
 * (string) an entity name
 
     e.g. FMCustomer
 
-* {object} properties
+* { onReconcile: <handler function> } object with [onReconcile handler function](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/reconciliationDataWrapper)
 
-    The property bag containing the properties to set on the Entity (e.g. onReconcile)
-
-#### example
+#### example: reconcile customer name
 
 ```javascript
 /* The following code could be inserted into the appInit in the business logic */
