@@ -29,7 +29,6 @@
 # [[Reconciliation data wrapper|reconciliationDataWrapper]]
 * [[get|reconciliationDataWrapper.get]]
 * [[set|reconciliationDataWrapper.set]]
-* [[expand|reconciliationDataWrapper.expand]]
 * [[getState|reconciliationDataWrapper.getState]]
 
 ***
