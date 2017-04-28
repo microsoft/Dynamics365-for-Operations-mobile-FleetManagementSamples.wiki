@@ -4,7 +4,7 @@ Returns a value for a given property of the entity.
 
 * (string) entity property
 
-* (boolean) include changes
+* (boolean) includeChanges
 
 #### example: reconcile customer name
 
