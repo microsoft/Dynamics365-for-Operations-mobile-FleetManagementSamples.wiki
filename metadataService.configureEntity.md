@@ -6,7 +6,7 @@ Configuring an entity allows specifying or overriding certain behaviors specific
 
     e.g. FMCustomer
 
-* { onReconcile: *handlerFunction* } object with [onReconcile handler function](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/reconciliationDataWrapper)
+* { onReconcile: *handlerFunction* } object with a  [reconciliation handler function](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/reconciliationDataWrapper)
 
 #### example: reconcile customer name
 
