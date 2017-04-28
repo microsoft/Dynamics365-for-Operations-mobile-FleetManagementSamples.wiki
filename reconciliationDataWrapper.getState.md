@@ -9,7 +9,7 @@ Possible values include:
 
 #### arguments
 
-* (boolean) includeChanges
+* (boolean) includeChanges (default = false)
 
 #### example: reconcile customer name
 
