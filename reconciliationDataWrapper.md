@@ -4,7 +4,7 @@ This event is fired during reconciliation and allows modification of a given ent
 ReconciliationHandler = function (dataWrapper, reconciledState) {}
 ```
 
-The dataWrapper has four APIs:
+reconciliationDataWrapper has four APIs:
 * [get](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/reconciliationDataWrapper.get)
 * [set](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/reconciliationDataWrapper.set)
 * [expand](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/reconciliationDataWrapper.expand)
