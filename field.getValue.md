@@ -2,7 +2,7 @@ Gets value for a non-editable field control.
 
 #### returns
 
-* string
+* string | any
 
 #### example
 ```javascript
