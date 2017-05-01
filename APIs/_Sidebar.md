@@ -88,6 +88,8 @@
     * [[getDesign|control.getDesign]]
 
 #### [[Field|field-class]]
+* Properties
+    * [[unWrapText|Field metadata.unWrapText]]
 * Methods
     * [[getEditableValue|field.getEditableValue]]
 
