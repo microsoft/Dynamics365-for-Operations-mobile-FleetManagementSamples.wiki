@@ -16,7 +16,7 @@ Gets control instance for the specified control name, from the page instance.
 
     var chargeTypeControl = pageInstance.getAction('FMRentalCharge_ChargeType');
 
-For getting control from inside a Part control, first the Part control has to be found. Part should have a page instance hosted inside it. So we should get the page instance and then do get control on that page instance.
+For getting control which is launced inside a Part control, first the Part control has to be found. Part should have a page instance hosted inside it. So we should get the page instance and then do get control on that page instance.
 
 If the Part control is added from design, then while adding we have to provide a unique name for the Part control. This name will be used for finding the part control.
 
