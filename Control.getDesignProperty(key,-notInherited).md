@@ -8,5 +8,6 @@ If notInherited is true, returns the property of the control and not the parent.
 * (object) [[Design properties|Design properties]]
 
 #### example
-
+```javascript
     var designObject = control.getDesignProperty("label", true);
+```
