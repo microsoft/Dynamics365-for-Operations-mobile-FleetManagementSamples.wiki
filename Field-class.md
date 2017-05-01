@@ -5,6 +5,8 @@ This represents the run-time instance of a field.
 * Methods
     * [[getValue()|field.getValue]]
     * [[getEditableValue()|field.getEditableValue]]
+    * [[getFormattedValue()|field.getFormattedValue]]
+    * [[getEditableFormattedValue()|field.getEditableFormattedValue]]
     * [[setEditableValue(value)|field.setEditableValue]]
     * [[hasUnwrapText()|field.hasUnwrapText]]
     * [[getEntityRef()|field.getEntityRef]]
