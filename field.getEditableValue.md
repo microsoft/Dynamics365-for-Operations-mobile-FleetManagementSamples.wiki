@@ -5,5 +5,6 @@ Gets editable value of the field.
 * string
 
 #### example
-
+```javascript
     var fieldEditableValue = field.getEditableValue();
+```
