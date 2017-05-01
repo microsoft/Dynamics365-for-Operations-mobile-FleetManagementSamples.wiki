@@ -8,7 +8,7 @@ This represents the runtime instance of a control. Modifying the properties are 
     * [[isEditable()|control.isEditable]]
     * [[applyDesign(design)|control.applyDesign]]
     * [[getDesign()|control.getDesign]]
-    * [[getDesignProperty(key, notInherited)|control.getDesignProperty]]
+    * [[getDesignProperty(key, notInherited)|Control.getDesignProperty]]
     * [[metadata()|control.metadata]]
     * [[parent()|control.parent]]
     * [[root()|control.root]]
