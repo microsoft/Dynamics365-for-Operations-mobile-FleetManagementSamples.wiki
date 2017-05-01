@@ -1,4 +1,4 @@
-Gets editable value of the field.
+Gets value for an editable field control
 
 #### returns
 
