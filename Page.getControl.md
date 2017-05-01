@@ -22,16 +22,13 @@ If the Part control is added from design, then while adding we have to provide a
 
 Example:
 
-Adding Part control from design:
+Below code adds Part control from design:
+
                                 type: 'Part',
                                 name: '$PartTeamMemberGrid',
                                 // Filter the workspace to the team reporting to the current worker reference.
                                 target: pageNames.DirectReports.PageName,
-                                filterLocalOnly: false,
-                                filterContext: metadataService.getFilterExpression(
-                                    pageNames.DirectReports.PageName,
-                                    pageNames.DirectReports.ControlNames.TeamMemberGrid.GridName,
-                                    pageNames.DirectReports.ControlNames.TeamMemberGrid.GridControls.ManagerRecId, 'Is', currentWorkerDataContract.currentWorkerReferenceValue),
+                                filterLocalOnly: false                                
                                
 Then below code finds control inside a Part:
 
