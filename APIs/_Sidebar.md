@@ -66,8 +66,6 @@
     * [[height|Image.height]]
     * [[width|Image.width]]
     * [[imageStyle|Image.imageStyle]]
-* List
-    * [[hideArrow|list-container.hideArrow]]
 * [[Navigation|Navigation]]
     * [[label|Navigation.label]]
     * [[style|Navigation.style]]
