@@ -21,3 +21,16 @@ Adds a Navigation control to the specified Page. When a user clicks on the Navig
 #### example
 
 `metadataService.addLink('Customer-details', 'Customer-rentals', 'cust-rentals-nav-control', 'Rentals', true);`
+
+#### For adding link in workspace page use $workspace as page name.
+
+        // Pages:
+	const pageNames = {
+	     WorkSpace: "$workspace"
+	};
+
+metadataService.addLink(pageNames.WorkSpace, pageNames.CustomerRentals, controlNames.CustomerRentals, 'Rentals', false);
+
+Rentals is a link added via add link in workspace page
+
+<img src="https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/LinkInWorkSpace.PNG" height="600">  
