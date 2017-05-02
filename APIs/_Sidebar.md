@@ -35,6 +35,7 @@
 ***
 
 # Workspace
+* [[Workspace page name|$workspace]]
 #### metadata
 * [[the design property|Design properties]]
 
