@@ -46,6 +46,9 @@
 * [[visible|Action.visible]]
 * [[onComplete|Action.onComplete]]
 
+# Task Validation
+* [[Mandatory|Task Validation Mandatory]]
+
 # Page 
 #### metadata
 * [[the design property|Design properties]]
