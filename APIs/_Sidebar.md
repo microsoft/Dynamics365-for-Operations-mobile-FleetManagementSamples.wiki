@@ -113,6 +113,8 @@
     * [[items|container.items]]
 * list container
     * [[hideArrow|list-container.hideArrow]]
+* Navigation
+    * [[hideArrow|Navigation hideArrow]]
 * flex container
     * [[flexFlow|flex-container.flexFlow]]
     * [[alignItems|flex-container.alignItems]]
