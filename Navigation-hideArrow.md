@@ -23,9 +23,10 @@ This property can only be added through the design object.
 }
 ```
 
-       default                                         
+default                                         
 :-----------------------------------------------------:
 <img src="https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/PageLinkWithArrow.PNG" height="600">  
-      `hideArrow: true`
+      
+`hideArrow: true`
 :----------------------------------------------:
 <img src="https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/PageLinkWithNoArrow.PNG" height="600">
