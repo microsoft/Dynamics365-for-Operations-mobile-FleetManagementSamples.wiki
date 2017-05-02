@@ -95,11 +95,8 @@
 * Methods
     * [[getEditableValue|field.getEditableValue]]
 
-#### [[Generic Value|genericValue-class]]
-
 #### [[List|list-class]]
 
-#### [[PageLink|pageLink-class]]
 ***
 
 # [[Design properties|Design properties]]
