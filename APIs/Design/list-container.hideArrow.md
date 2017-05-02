@@ -13,25 +13,37 @@ This property can only be added through the design object.
 #### example
 
 ```
-padding: "std",
-"items":
-[
-    {
-        "name": "Grid",
+{
         "flexSize": "1",
-        hideArrow: true,
-        "hideSearchBar": true,
-        "itemBorder": false,
-        "design":
-        {
-            "flexFlow": "column nowrap",
-            "justifyItems": "flex-start",
-            "border": "none",
-            padding: "std",
-            items: [{
+	"allowScroll": true,
+	items:
+	     [
+	        // Part to include all active reservations
+		{
+			"type": "Part",
+			target: "All-Active-Reservations",
+			design:
+			       {
+					// page
+					"flexFlow": "column nowrap",
+					"items":
+						[
+							{
+								"name": "RentalsGrid",
+								"flexSize": "1",
+								"hideSearchBar": true,
+								"hideArrow": true,
+								"itemBorder": true,
+								"padding": "small",
+								"design":
+									{
             ...
 ```
 
-       default                                         |        `hideArrow: true`
-:-----------------------------------------------------:|:----------------------------------------------:
-<img src="https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/expense_management_arrows.PNG" height="600">  | <img src="https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/expense_management.PNG" height="600">
+default                                         
+:-----------------------------------------------------:
+<img src="https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/ListWithArrow.PNG" height="600">  
+      
+`hideArrow: true`
+:----------------------------------------------:
+<img src="https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/ListWithNoArrow.PNG" height="600">
