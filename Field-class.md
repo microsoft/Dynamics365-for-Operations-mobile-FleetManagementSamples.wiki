@@ -12,3 +12,7 @@ This represents the run-time instance of a field.
     * [[getEntityRef()|field.getEntityRef]]
     * [[hasRefLink()|field.hasRefLink]]
     * [[getRefLink()|field.getRefLink]]
+    * getFieldLink()
+    * hasFieldLink()
+    * hasLink()
+
