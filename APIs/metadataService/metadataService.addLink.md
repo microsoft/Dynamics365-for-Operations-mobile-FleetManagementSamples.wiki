@@ -31,6 +31,6 @@ Adds a Navigation control to the specified Page. When a user clicks on the Navig
 
 metadataService.addLink(pageNames.WorkSpace, pageNames.CustomerRentals, controlNames.CustomerRentals, 'Rentals', false);
 
-Rentals is a link added via add link in workspace page
+Rentals is a link added via addLink in workspace page
 
 <img src="https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/LinkInWorkSpace.PNG" height="600">  
