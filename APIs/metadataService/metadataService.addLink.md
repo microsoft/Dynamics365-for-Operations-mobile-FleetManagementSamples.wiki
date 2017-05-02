@@ -29,7 +29,7 @@ Adds a Navigation control to the specified Page. When a user clicks on the Navig
 	     WorkSpace: "$workspace"
 	};
 
-metadataService.addLink(pageNames.WorkSpace, pageNames.CustomerRentals, controlNames.CustomerRentals, 'Rentals', false);
+`metadataService.addLink(pageNames.WorkSpace, pageNames.CustomerRentals, controlNames.CustomerRentals, 'Rentals', false);`
 
 Rentals is a link added via addLink in workspace page
 
