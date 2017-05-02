@@ -20,7 +20,7 @@ For getting control which is launced inside a Part control, first the Part contr
 
 If the Part control is added from design, then while adding we have to provide a unique name for the Part control. This name will be used for finding the part control.
 
-Example:
+#### example
 
 Below code adds Part control from design:
 
