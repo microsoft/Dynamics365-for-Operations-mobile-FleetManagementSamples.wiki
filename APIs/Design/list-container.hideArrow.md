@@ -20,23 +20,21 @@ This property can only be added through the design object.
 	     [
 	        // Part to include all active reservations
 		{
-			"type": "Part",
-			target: "All-Active-Reservations",
-			design:
-			       {
-					// page
-					"flexFlow": "column nowrap",
-					"items":
-						[
+		   "type": "Part",
+		    target: "All-Active-Reservations",
+		    design:{
+				// page
+				"flexFlow": "column nowrap",
+				"items": [
+					    {
+						"name": "RentalsGrid",
+						"flexSize": "1",
+						"hideSearchBar": true,
+						"hideArrow": true,
+						"itemBorder": true,
+						"padding": "small",
+						"design":
 							{
-								"name": "RentalsGrid",
-								"flexSize": "1",
-								"hideSearchBar": true,
-								"hideArrow": true,
-								"itemBorder": true,
-								"padding": "small",
-								"design":
-									{
             ...
 ```
 
