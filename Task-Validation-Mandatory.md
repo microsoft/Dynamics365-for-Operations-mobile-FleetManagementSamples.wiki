@@ -2,6 +2,8 @@ Detects mandatory attributes, from AX form, DataSource, table or Map metadata, t
 
 Moreover, maker can set task fields as required in extended business logic.
 
+Done Button will remain disabled unless all validation errors are corrected in a page.
+
 ### Note:
 
 Detecting of mandatory fields from AX form, DataSource, table or Map metadata is available for all controls except lookup controls. This feature will be available for lookup control from PlatUpdate7 onwards. However, lookups can be marked as mandatory from extended business logic.
