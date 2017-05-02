@@ -23,6 +23,9 @@ This property can only be added through the design object.
 }
 ```
 
-       default                                         |        `hideArrow: true`
-:-----------------------------------------------------:|:----------------------------------------------:
-<img src="https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/PageLinkWithArrow.PNG" height="600">  | <img src="https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/PageLinkWithNoArrow.PNG" height="600">
+       default                                         
+:-----------------------------------------------------:
+<img src="https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/PageLinkWithArrow.PNG" height="600">  
+      `hideArrow: true`
+:----------------------------------------------:
+<img src="https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/PageLinkWithNoArrow.PNG" height="600">
