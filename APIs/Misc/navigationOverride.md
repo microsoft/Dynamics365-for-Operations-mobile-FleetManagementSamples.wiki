@@ -94,11 +94,6 @@ Below code shows how a navigation control is configured on onDataLoaded function
          2. Wires up the onDastaLoaded of the page which has the navigation control
 
          let pageInitialization = function (pageMetadata, context) {
-		// Reservation Details - Show actions conditionally based on rental status
-		if (pageMetadata.Name === pageNames.ReservationDetails) {
-			metadataService.configurePage(pageNames.ReservationDetails, { onDataLoaded: 
-                        handlers.reservationDetailsLoaded });
-		}
 		if (pageMetadata.Name === pageNames.CustomerDetails) {
 			metadataService.configurePage(pageNames.CustomerDetails, { onDataLoaded: 
                         handlers.customerDetailsLoaded });
