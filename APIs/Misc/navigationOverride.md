@@ -8,7 +8,7 @@ The navigationOverride is an object which exposes the following properties.
 
 * replace
 
-    boolean Optional parameter. If set to true then after Navigation is fired it will replace last history record.
+    boolean optional parameter. If set to true then after Navigation is fired it will replace last history record.
 
 * params.appId
 
