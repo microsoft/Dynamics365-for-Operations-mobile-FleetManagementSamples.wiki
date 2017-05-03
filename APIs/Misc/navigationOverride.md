@@ -65,7 +65,7 @@ Navigation object can be configured to go to list of workspaces page (first page
 		icon: "exit",
 		background: "negative",
 		navigation: {
-			to: "exit", //to should be set to home
+			to: "exit", //to should be set to exit
 			params: {} //Params should be set to empty object
 		}
 	  }
