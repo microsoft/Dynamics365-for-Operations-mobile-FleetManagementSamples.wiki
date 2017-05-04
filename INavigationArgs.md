@@ -7,7 +7,7 @@ interface INavigationArgs {
     replace?: boolean; //This removes current view firing navigation from navigation history stack
 }
 ```
-Where NavigationOptions is a derived interface (from IPageOptions) containing the following (optional) properties:
+Where NavigationOptions is a [partial interface](https://www.typescriptlang.org/docs/handbook/advanced-types.html) of IPageOptions containing the following (optional) properties:
 ```javascript
 export interface IPageOptions {
     appId: string;
