@@ -12,8 +12,8 @@
 
 ### [[configureControl|metadataService.configureControl]]
 * [[Mandatory|configureControl.mandatory]]
-* [[boundField|configureControl.hidden]]    
-* [[hidden|Control.hidden]]
+* [[boundField|Control.boundField]]    
+* [[hidden|configureControl.hidden]]
 * [[extType|Control.extType]]
 * [[date|Control.date]]
 
