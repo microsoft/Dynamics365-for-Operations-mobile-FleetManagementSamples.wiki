@@ -19,6 +19,7 @@
 * [[Barcode scanner|Barcode-scanner]]
 
 ### [[configurePage|metadataService.configurePage]]
+* [[design|configurePage.design]]
 * [[the design property|Design properties]]
 * [[onDataLoaded|Page.onDataLoaded]]
 
