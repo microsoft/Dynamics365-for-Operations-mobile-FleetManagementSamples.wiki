@@ -6,19 +6,28 @@
 * [[findPage|metadataService.findPage]]
 * [[findTask|metadataService.findTask]]
 
-# [[configureWorkspace|metadataService.configureWorkspace]]
+### [[configureWorkspace|metadataService.configureWorkspace]]
+* [[Workspace page name|$workspace]]
+#### metadata
+* [[the design property|Design properties]]
 
-# [[configureControl|metadataService.configureControl]]
+### [[configureControl|metadataService.configureControl]]
 
-# [[configurePage|metadataService.configurePage]]
+### [[configurePage|metadataService.configurePage]]
+* [[the design property|Design properties]]
+* [[onDataLoaded|Page.onDataLoaded]]
 
-# [[configureAction|metadataService.configureAction]]        
+### [[configureAction|metadataService.configureAction]]   
+* [[sourcePage|Action.sourcePage]]
+* [[isIdempotent|Action.isIdempotent]]
+* [[visible|Action.visible]]
+* [[onComplete|Action.onComplete]]     
 
-# [[configureEntity|metadataService.configureEntity]]
+### [[configureEntity|metadataService.configureEntity]]
 
-# [[configureLookup|metadataService.configureLookup]]
+### [[configureLookup|metadataService.configureLookup]]
 
-# navigation
+### navigation
 * [[hideNavigation|metadataService.hideNavigation]]  
 * [[addLink|metadataService.addLink]]
 ***
@@ -27,14 +36,14 @@
 * [[getEntityData|dataService.getEntityData]]
 * [[setFieldUpdater|dataService.setFieldUpdater]]
 
-# [[Entity Data wrapper|entityDataWrapper]]
+### [[Entity Data wrapper|entityDataWrapper]]
 * [[getPropertyValue|entityDataWrapper.getPropertyValue]]
 
-# [[Data wrapper|dataWrapper]]
+### [[Data wrapper|dataWrapper]]
 * [[getControlValue|dataWrapper.getControlValue]]
 * [[setControlValue|dataWrapper.setControlValue]]
 
-# [[Reconciliation data wrapper|reconciliationDataWrapper]]
+### [[Reconciliation data wrapper|reconciliationDataWrapper]]
 * [[get|reconciliationDataWrapper.get]]
 * [[set|reconciliationDataWrapper.set]]
 * [[expand|reconciliationDataWrapper.expand]]
@@ -42,25 +51,8 @@
 
 ***
 
-# Workspace
-* [[Workspace page name|$workspace]]
-#### metadata
-* [[the design property|Design properties]]
-
-# Action
-#### metadata
-* [[sourcePage|Action.sourcePage]]
-* [[isIdempotent|Action.isIdempotent]]
-* [[visible|Action.visible]]
-* [[onComplete|Action.onComplete]]
-
 # Task Validation
 * [[Mandatory|Task Validation Mandatory]]
-
-# Page 
-#### metadata
-* [[the design property|Design properties]]
-* [[onDataLoaded|Page.onDataLoaded]]
 
 #### [[Base|page-Class]] 
 * [[getAction|page.getAction]]
