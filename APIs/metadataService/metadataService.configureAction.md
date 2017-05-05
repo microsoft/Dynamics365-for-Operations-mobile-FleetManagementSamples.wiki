@@ -12,4 +12,6 @@ Configuring an Action allows specifying or overriding certain behaviors specific
 
 #### example
 
+```javascript
 `metadataService.configureAction('Edit-Reservation', {/// properties to set});`
+```
