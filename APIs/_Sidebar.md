@@ -12,6 +12,10 @@
 
 ### [[configureControl|metadataService.configureControl]]
 * [[Mandatory|Task Validation Mandatory]]
+* [[boundField|Control.boundField]]    
+* [[hidden|Control.hidden]]
+* [[extType|Control.extType]]
+* [[date|Control.date]]
 
 ### [[configurePage|metadataService.configurePage]]
 * [[the design property|Design properties]]
@@ -51,6 +55,8 @@
 
 ***
 
+# Page
+
 #### [[Base|page-Class]] 
 * [[getAction|page.getAction]]
 * [[getControl|page.getControl]]
@@ -58,11 +64,6 @@
 # Control  
 
 #### metadata
-* Any
-    * [[boundField|Control.boundField]]    
-    * [[hidden|Control.hidden]]
-    * [[extType|Control.extType]]
-    * [[date|Control.date]]
 * Image
     * [[height|Image.height]]
     * [[width|Image.width]]
