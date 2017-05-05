@@ -14,8 +14,8 @@ metadataService.configureControl(actionNames.CustomerNew, controlNames.CustomerE
 metadataService.configureControl(actionNames.CustomerNew, controlNames.CustomerCellPhone, { Mandatory: true });
 metadataService.configureControl(actionNames.CustomerNew, controlNames.CustomerFirstName, { Mandatory: true });
 metadataService.configureControl(actionNames.CustomerNew, controlNames.CustomerLastName, { Mandatory: true });
-metadataService.configureControl(actionNames.CustomerNew, controlNames.CustomerLicense, { extType: "Barcode", Mandatory: true });`
-
+metadataService.configureControl(actionNames.CustomerNew, controlNames.CustomerLicense, { extType: "Barcode", Mandatory: true });
+```
 <img src="https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/MandatoryControls.PNG" height="600">  
 
 ### Marking Lookup control mandatory from extended business logic
@@ -25,4 +25,3 @@ metadataService.configureControl(actionNames.CustomerNew, controlNames.CustomerL
 
 <img src="https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/blob/master/images/MandatoryLookupControl.PNG" height="600"> 
 
-```
