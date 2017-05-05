@@ -8,7 +8,7 @@
 
 ### [[configureWorkspace|metadataService.configureWorkspace]]
 * [[Workspace page name|$workspace]]
-* [[the design property|Design properties]]
+* [[design|configureWorkspace.design]]
 
 ### [[configureControl|metadataService.configureControl]]
 * [[Mandatory|configureControl.mandatory]]
@@ -20,7 +20,6 @@
 
 ### [[configurePage|metadataService.configurePage]]
 * [[design|configurePage.design]]
-* [[the design property|Design properties]]
 * [[onDataLoaded|Page.onDataLoaded]]
 
 ### [[configureAction|metadataService.configureAction]]   
