@@ -28,7 +28,7 @@
 * [[onComplete|Action.onComplete]]     
 
 ### [[configureEntity|metadataService.configureEntity]]
-* [[onReconcile|metadataService.configureEntity]]
+* [[onReconcile|Entity.onReconcile]]
 
 ### [[configureLookup|metadataService.configureLookup]]
 
