@@ -5,13 +5,13 @@ Allows modification of page instance properties and page data.
 #### arguments
 
 * (function) a handler
-
+        ```javascript
         function dataLoadedHandler(pageInstance, dataWrapper) {}
-
+        ```
     The function to execute when the Page data is loaded. The function will be passed an instance of a [[page class|page-Class]] and an instance of a [[dataWrapper|dataWrapper]]. 
 
 #### example: updating visibility of actions on a page based on the record
-
+```javascript
     metadataService.configurePage(pageNames.ReservationDetails, { onDataLoaded: handlers.configureReservationDetails_RentalStatusBehavior });
 
     // Update the visibility of Actions on the Reservation details Page based on the state of the Reservation
@@ -30,5 +30,5 @@ Allows modification of page instance properties and page data.
 			pageInstance.getAction(actionNames.ReservationDelete).hidden = false;
 		}
 	},
-
+```
 
