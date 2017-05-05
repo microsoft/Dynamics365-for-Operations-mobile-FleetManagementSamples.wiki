@@ -11,6 +11,7 @@
 * [[the design property|Design properties]]
 
 ### [[configureControl|metadataService.configureControl]]
+* [[Mandatory|Task Validation Mandatory]]
 
 ### [[configurePage|metadataService.configurePage]]
 * [[the design property|Design properties]]
@@ -49,9 +50,6 @@
 * [[getState|reconciliationDataWrapper.getState]]
 
 ***
-
-# Task Validation
-* [[Mandatory|Task Validation Mandatory]]
 
 #### [[Base|page-Class]] 
 * [[getAction|page.getAction]]
