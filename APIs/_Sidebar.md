@@ -16,6 +16,7 @@
 * [[hidden|configureControl.hidden]]
 * [[extType|Control.extType]]
 * [[date|Control.date]]
+* [[Barcode scanner|Barcode-scanner]]
 
 ### [[configurePage|metadataService.configurePage]]
 * [[the design property|Design properties]]
