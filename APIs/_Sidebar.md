@@ -25,7 +25,8 @@
 * [[sourcePage|Action.sourcePage]]
 * [[isIdempotent|Action.isIdempotent]]
 * [[visible|Action.visible]]
-* [[onComplete|Action.onComplete]]     
+* [[onComplete|Action.onComplete]]
+* [[onSubmit|Action.onSubmit]]   
 
 ### [[configureEntity|metadataService.configureEntity]]
 * [[onReconcile|Entity.onReconcile]]
