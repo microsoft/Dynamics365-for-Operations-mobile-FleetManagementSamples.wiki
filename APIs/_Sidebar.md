@@ -28,6 +28,7 @@
 * [[onComplete|Action.onComplete]]     
 
 ### [[configureEntity|metadataService.configureEntity]]
+* [[onReconcile|metadataService.configureEntity]]
 
 ### [[configureLookup|metadataService.configureLookup]]
 
