@@ -10,5 +10,6 @@ Configures a field on an Action to behave as a lookup. Requires using an exising
     * (string) _displayField_ : Control name. The name of a control on the Page, whose value should be displayed to the user. Usually, this value is user-friendly/user-readable text.
 
 #### example
-
+```javascript
 `metadataService.configureLookup('Add-Reservation', 'FMRental_Customer', { lookupPage: 'All-Customers', valueField: 'FMCustomer_RecId', displayField: 'FMCustomer_FullName'});`
+```
