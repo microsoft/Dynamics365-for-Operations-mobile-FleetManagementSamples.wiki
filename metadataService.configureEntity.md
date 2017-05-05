@@ -1,30 +1,17 @@
-Configuring an entity allows specifying or overriding certain behaviors specific to the entity.
+Configuring an entity allows specifying or overriding certain behaviors specific to the entity. 
 
 #### arguments
 
 * (string) an entity name
 
-    *e.g. "FMCustomer"*
+    The entity in the local store.
 
-* { onReconcile: *handlerFunction* }
+* {object} properties
 
-    object with onReconcile as the key and a  [reconciliation handler function](https://github.com/Microsoft/Dynamics365-for-Operations-mobile-FleetManagementSamples/wiki/reconciliationDataWrapper) as the value
+    The property bag containing the properties to set on the entity
 
-#### example: reconcile customer name
+#### example
 
 ```javascript
-/* The following code could be inserted into the appInit in the business logic */
-
-/* When offline, reconcile customer name */
-var FMCustomerReconciliationHandler = function (dataWrapper, reconciledState) {
-    if (!dataWrapper) return;
-    if (reconciledState === 2) {
-        var firstName = dataWrapper.get("FirstName");
-        var lastName = dataWrapper.get("LastName");
-        if (firstName && lastName) {
-            dataWrapper.set("fullName", firstName + " " + lastName);
-        }
-    }
-}
-metadataService.configureEntity("FMCustomer", { onReconcile: FMCustomerReconciliationHandler});
+metadataService.configureEntity("FMCustomer", { /*properties to set*/ });
 ```
