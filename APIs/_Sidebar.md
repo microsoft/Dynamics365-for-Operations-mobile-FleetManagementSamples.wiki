@@ -11,7 +11,7 @@
 * [[the design property|Design properties]]
 
 ### [[configureControl|metadataService.configureControl]]
-* [[Mandatory|Task Validation Mandatory]]
+* [[Mandatory|configureControl.mandatory]]
 * [[boundField|configureControl.hidden]]    
 * [[hidden|Control.hidden]]
 * [[extType|Control.extType]]
