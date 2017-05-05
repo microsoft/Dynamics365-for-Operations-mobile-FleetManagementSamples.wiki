@@ -12,7 +12,7 @@
 
 ### [[configureControl|metadataService.configureControl]]
 * [[Mandatory|Task Validation Mandatory]]
-* [[boundField|Control.boundField]]    
+* [[boundField|configureControl.hidden]]    
 * [[hidden|Control.hidden]]
 * [[extType|Control.extType]]
 * [[date|Control.date]]
