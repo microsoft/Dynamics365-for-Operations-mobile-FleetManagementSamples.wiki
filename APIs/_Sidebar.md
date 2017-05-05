@@ -1,18 +1,26 @@
 [[Home|Home]]
 
 # metadataService
-* [[addLink|metadataService.addLink]]
-* [[configureAction|metadataService.configureAction]]        
-* [[configureControl|metadataService.configureControl]]
-* [[configureEntity|metadataService.configureEntity]]
-* [[configureLookup|metadataService.configureLookup]]
-* [[configurePage|metadataService.configurePage]]
-* [[configureWorkspace|metadataService.configureWorkspace]]
+
 * [[findControl|metadataService.findControl]]
 * [[findPage|metadataService.findPage]]
 * [[findTask|metadataService.findTask]]
-* [[hideNavigation|metadataService.hideNavigation]]  
 
+# [[configureWorkspace|metadataService.configureWorkspace]]
+
+# [[configureControl|metadataService.configureControl]]
+
+# [[configurePage|metadataService.configurePage]]
+
+# [[configureAction|metadataService.configureAction]]        
+
+# [[configureEntity|metadataService.configureEntity]]
+
+# [[configureLookup|metadataService.configureLookup]]
+
+# navigation
+* [[hideNavigation|metadataService.hideNavigation]]  
+* [[addLink|metadataService.addLink]]
 ***
 
 # dataService
