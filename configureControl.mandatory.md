@@ -1,6 +1,16 @@
 Setting task fields as required. User will not be able to submit data to server unless values for mandatory fields are provided.
 
-### example
+arguments
+
+- (string) an action name
+
+- (string) a control name
+
+- (boolean) a flag
+
+   If set to true, the control is mandatory.
+
+### examples
 ```javascript
 metadataService.configureControl(actionNames.CustomerNew, controlNames.CustomerEmail, { Mandatory: true });
 metadataService.configureControl(actionNames.CustomerNew, controlNames.CustomerCellPhone, { Mandatory: true });
