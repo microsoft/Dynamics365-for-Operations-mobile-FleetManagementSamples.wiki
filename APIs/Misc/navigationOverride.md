@@ -23,11 +23,10 @@ The navigationOverride is an object which exposes the following properties.
     The Id of the Page to navigate to. You can use metadataService.findPage to locate the desired Page, then access the Id property on the metadata.
 
 #### example
-
-                ```javascript
-		navigation.params.pageId = metadataService.findPage("Customer-details").Id;
-                navigation.params.pageId = dataService.getEntityData("FMCustomer",entityId);
-                ```
+```javascript
+navigation.params.pageId = metadataService.findPage("Customer-details").Id;
+navigation.params.pageId = dataService.getEntityData("FMCustomer",entityId);
+```
 
 ### Home
 
@@ -35,7 +34,7 @@ Navigation object can be configured to go to root of the workspace page. This ca
     
 ### Code for Home navigation with design:
 
-          ```javascript 
+```javascript 
           {
 		type: "Navigation",
 		label: "Home",
@@ -46,10 +45,10 @@ Navigation object can be configured to go to root of the workspace page. This ca
 			to: "home", //to should be set to home
 		}
 	  }
-         ```
+```
 You can also just provide target. target should be just set to 'home'
 
-        ```javascript
+```javascript
          {
 		type: "Navigation",
 		label: "Home",
@@ -58,20 +57,20 @@ You can also just provide target. target should be just set to 'home'
 		background: "negative",
 		target: to: "home", //to should be set to home
 	 }
-         ```
+```
      
 ### Code for Home navigation without design. Give target page name as 'home'.
 
-         ```javascript
+```javascript
          metadataService.addLink(pageNames.CustomerDetails, 'home', controlNames.Home, 'Home', false);`
-         ```
+```
 ### Exit
 
 Navigation object can be configured to go to list of workspaces page (first page that appears after logging in). This can be done both for page with or without design object.
     
 ### Code for Exit navigation with design:
 
-             ```javascript
+```javascript
              {
 		type: "Navigation",
 		label: "Exit",
@@ -82,10 +81,10 @@ Navigation object can be configured to go to list of workspaces page (first page
 			to: "exit", //to should be set to exit
 		}
 	  }
-          ```
+```
 You can also just provide target. target should be just set to 'exit'
 
-          ```javascript
+```javascript
           {
 		type: "Navigation",
 		label: "Exit",
@@ -94,13 +93,13 @@ You can also just provide target. target should be just set to 'exit'
 		background: "negative",
 		target: to: "exit", //to should be set to exit
          }
-        ```
+```
      
 ### Code for Home navigation without design. Give target page name as 'exit'.
 
-          ```javascript
+```javascript
           metadataService.addLink(pageNames.CustomerDetails, 'exit', controlNames.Exit, 'Exit', false);`
-         ```
+```
 ### Replace
       
 Navigation object can be configured so that page firing the navigation should not be part of history stack. Which means after Navigation is fired it will replace last history record.
@@ -111,25 +110,25 @@ Below code shows how a navigation control is configured on onDataLoaded function
 
          1. Adds the navigation control
 
-         ```javascript         
+```javascript         
             metadataService.addLink(pageNames.CustomerDetails, pageNames.CustomerRentals, controlNames.CustomerRentals, 
             'Rentals', true);
-         ```
+```
          
          2. Wires up the onDastaLoaded of the page which has the navigation control
 
-        ```javascript 
+```javascript 
         let pageInitialization = function (pageMetadata, context) {
 		if (pageMetadata.Name === pageNames.CustomerDetails) {
 			metadataService.configurePage(pageNames.CustomerDetails, { onDataLoaded: 
                         handlers.customerDetailsLoaded });
 		}
 	};
-        ```
+```
         
         3. Configures navigation object to set 'replace: true'
 
-       ```javascript
+```javascript
        customerDetailsLoaded: function (pageInstance, dataWrapper) {
 			var rentalsControl = pageInstance.getControl(controlNames.CustomerRentals);
                         if (rentalsControl) {
@@ -139,6 +138,6 @@ Below code shows how a navigation control is configured on onDataLoaded function
                                navigation: navigationObject });
                         }
 		   }
-        ```
+```
        
      
