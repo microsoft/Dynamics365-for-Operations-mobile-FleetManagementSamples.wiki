@@ -55,7 +55,7 @@ You can also just provide target. Target should be just set to 'home'. This is a
 		style: "button",
 		icon: "home",
 		background: "negative",
-		target: "home" //to should be set to home
+		target: "home" //should be set to home
 	 }
 ```
      
@@ -98,7 +98,7 @@ You can also just provide target. target should be just set to 'exit'. This is a
 		style: "button",
 		icon: "checkmark",
 		background: "negative",
-		target: "exit" //to should be set to exit
+		target: "exit" //should be set to exit
          }
 ```
      
