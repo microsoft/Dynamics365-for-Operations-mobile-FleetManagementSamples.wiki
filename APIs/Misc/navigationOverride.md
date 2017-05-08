@@ -117,7 +117,7 @@ Before May 2017 release, we need configure control as well:
       
 Navigation object can be configured so that page firing the navigation should not be part of history stack. Which means after Navigation is fired it will replace last history record.
 
-### example
+#### example
 
 Below code shows how a navigation control is configured on onDataLoaded function of a page.
 
