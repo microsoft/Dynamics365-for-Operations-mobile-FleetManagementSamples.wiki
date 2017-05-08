@@ -62,7 +62,7 @@ You can also just provide target. target should be just set to 'home'
 ### Code for Home navigation without design. Give target page name as 'home'.
 
 ```javascript
-         metadataService.addLink(pageNames.CustomerDetails, 'home', controlNames.Home, 'Home', false);`
+         metadataService.addLink(pageNames.CustomerDetails, 'home', controlNames.Home, 'Home', false);
 ```
 ### Exit
 
@@ -98,7 +98,7 @@ You can also just provide target. target should be just set to 'exit'
 ### Code for Home navigation without design. Give target page name as 'exit'.
 
 ```javascript
-          metadataService.addLink(pageNames.CustomerDetails, 'exit', controlNames.Exit, 'Exit', false);`
+          metadataService.addLink(pageNames.CustomerDetails, 'exit', controlNames.Exit, 'Exit', false);
 ```
 ### Replace
       
