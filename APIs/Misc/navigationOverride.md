@@ -23,6 +23,7 @@ The navigationOverride is an object which exposes the following properties.
     The Id of the Page to navigate to. You can use metadataService.findPage to locate the desired Page, then access the Id property on the metadata.
 
 #### example
+
                 ```javascript
 		navigation.params.pageId = metadataService.findPage("Customer-details").Id;
                 navigation.params.pageId = dataService.getEntityData("FMCustomer",entityId);
@@ -33,6 +34,7 @@ The navigationOverride is an object which exposes the following properties.
 Navigation object can be configured to go to root of the workspace page. This can be done both for page with or without design object.
     
 ### Code for Home navigation with design:
+
           ```javascript 
           {
 		type: "Navigation",
@@ -46,6 +48,7 @@ Navigation object can be configured to go to root of the workspace page. This ca
 	  }
          ```
 You can also just provide target. target should be just set to 'home'
+
         ```javascript
          {
 		type: "Navigation",
@@ -58,6 +61,7 @@ You can also just provide target. target should be just set to 'home'
          ```
      
 ### Code for Home navigation without design. Give target page name as 'home'.
+
          ```javascript
          metadataService.addLink(pageNames.CustomerDetails, 'home', controlNames.Home, 'Home', false);`
          ```
@@ -66,6 +70,7 @@ You can also just provide target. target should be just set to 'home'
 Navigation object can be configured to go to list of workspaces page (first page that appears after logging in). This can be done both for page with or without design object.
     
 ### Code for Exit navigation with design:
+
              ```javascript
              {
 		type: "Navigation",
@@ -79,6 +84,7 @@ Navigation object can be configured to go to list of workspaces page (first page
 	  }
           ```
 You can also just provide target. target should be just set to 'exit'
+
           ```javascript
           {
 		type: "Navigation",
@@ -91,6 +97,7 @@ You can also just provide target. target should be just set to 'exit'
         ```
      
 ### Code for Home navigation without design. Give target page name as 'exit'.
+
           ```javascript
           metadataService.addLink(pageNames.CustomerDetails, 'exit', controlNames.Exit, 'Exit', false);`
          ```
@@ -121,6 +128,7 @@ Below code shows how a navigation control is configured on onDataLoaded function
         ```
         
         3. Configures navigation object to set 'replace: true'
+
        ```javascript
        customerDetailsLoaded: function (pageInstance, dataWrapper) {
 			var rentalsControl = pageInstance.getControl(controlNames.CustomerRentals);
