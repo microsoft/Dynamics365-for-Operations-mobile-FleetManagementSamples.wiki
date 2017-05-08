@@ -32,7 +32,7 @@ navigation.params.pageId = dataService.getEntityData("FMCustomer",entityId);
 
 Navigation object can be configured to go to root of the workspace page. This can be done both for page with or without design object.
     
-####### Code for Home navigation with design:
+#### Code for Home navigation with design:
 
 ```javascript 
           {
@@ -59,7 +59,7 @@ You can also just provide target. Target should be just set to 'home'. This is a
 	 }
 ```
      
-####### Code for Home navigation without design. Give target page name as 'home'.
+#### Code for Home navigation without design. Give target page name as 'home'.
 
 ```javascript
          metadataService.addLink(pageNames.CustomerDetails, 'home', controlNames.Home, 'Home', false);
@@ -75,7 +75,7 @@ Before May 2017 release, we need configure control as well:
 
 Navigation object can be configured to go to list of workspaces page (first page that appears after logging in). This can be done both for page with or without design object.
     
-####### Code for Exit navigation with design:
+#### Code for Exit navigation with design:
 
 ```javascript
              {
@@ -102,7 +102,7 @@ You can also just provide target. target should be just set to 'exit'. This is a
          }
 ```
      
-####### Code for Home navigation without design
+#### Code for Home navigation without design
 
 ```javascript
           metadataService.addLink(pageNames.CustomerDetails, 'exit', controlNames.Exit, 'Exit', false);
