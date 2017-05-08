@@ -40,18 +40,24 @@ Navigation object can be configured to go to root of the workspace page. This ca
 		background: "negative",
 		navigation: {
 			to: "home", //to should be set to home
-			params: {} //Params should be set to empty object
 		}
 	  }
+
+You can also just provide target. target should be just set to 'home'
+        {
+		type: "Navigation",
+		label: "Home",
+		style: "button",
+		icon: "home",
+		background: "negative",
+		target: to: "home", //to should be set to home
+	 }
+
      
-### Code for Home navigation without design:
+### Code for Home navigation without design. Give target page name as 'home'.
 
-         1. First add link for home
-                 metadataService.addLink(pageNames.CustomerDetails, undefined, controlNames.Home, 'Home', false);
-         2. Then configure the navigation object
-                 metadataService.configureControl(pageNames.CustomerDetails, controlNames.Home, { navigation: {to : 
-                 "home"} });
-
+         metadataService.addLink(pageNames.CustomerDetails, 'home', controlNames.Home, 'Home', false);
+     
 ### Exit
 
 Navigation object can be configured to go to list of workspaces page (first page that appears after logging in). This can be done both for page with or without design object.
@@ -60,24 +66,28 @@ Navigation object can be configured to go to list of workspaces page (first page
 
              {
 		type: "Navigation",
-		label: "Home",
+		label: "Exit",
 		style: "button",
-		icon: "exit",
+		icon: "checkmark",
 		background: "negative",
 		navigation: {
 			to: "exit", //to should be set to exit
-			params: {} //Params should be set to empty object
 		}
 	  }
-
+You can also just provide target. target should be just set to 'exit'
+        {
+		type: "Navigation",
+		label: "Exit",
+		style: "button",
+		icon: "checkmark",
+		background: "negative",
+		target: to: "exit", //to should be set to exit
+         }
      
-### Code for Home navigation without design:
-
-         1. First add link for exit
-                 metadataService.addLink(pageNames.CustomerDetails, undefined, controlNames.Exit, 'Exit', false);
-         2. Then configure the navigation object
-                 metadataService.configureControl(pageNames.CustomerDetails, controlNames.Exit, { navigation: {to : 
-                 "exit"} });
+### Code for Home navigation without design. Give target page name as 'exit'.
+          
+          metadataService.addLink(pageNames.CustomerDetails, 'exit', controlNames.Exit, 'Exit', false);
+         
 ### Replace
       
 Navigation object can be configured so that page firing the navigation should not be part of history stack. Which means after Navigation is fired it will replace last history record.
@@ -104,10 +114,12 @@ Below code shows how a navigation control is configured on onDataLoaded function
 
        customerDetailsLoaded: function (pageInstance, dataWrapper) {
 			var rentalsControl = pageInstance.getControl(controlNames.CustomerRentals);
-			var navigationObject = rentalsControl.metadata().Navigation;
-			navigationObject.replace = true; //This will remove the current page from history stack 
-			metadataService.configureControl(pageNames.CustomerDetails, controlNames.CustomerRentals, { 
-                          navigation: navigationObject });
-		}
+                        if (rentalsControl) {
+                            var navigationObject = rentalsControl.metadata().Navigation;
+			    navigationObject.replace = true; //This will remove the current page from history stack 
+			    metadataService.configureControl(pageNames.CustomerDetails, controlNames.CustomerRentals, { 
+                               navigation: navigationObject });
+                        }
+		   }
        
      
