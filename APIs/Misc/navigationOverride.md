@@ -42,7 +42,7 @@ Navigation object can be configured to go to root of the workspace page. This ca
 		icon: "home",
 		background: "negative",
 		navigation: {
-			to: "home", //to should be set to home
+			to: "home" //to should be set to home
 		}
 	  }
 ```
@@ -55,7 +55,7 @@ You can also just provide target. target should be just set to 'home'
 		style: "button",
 		icon: "home",
 		background: "negative",
-		target: to: "home", //to should be set to home
+		target: "home" //to should be set to home
 	 }
 ```
      
@@ -78,7 +78,7 @@ Navigation object can be configured to go to list of workspaces page (first page
 		icon: "checkmark",
 		background: "negative",
 		navigation: {
-			to: "exit", //to should be set to exit
+			to: "exit" //to should be set to exit
 		}
 	  }
 ```
@@ -91,7 +91,7 @@ You can also just provide target. target should be just set to 'exit'
 		style: "button",
 		icon: "checkmark",
 		background: "negative",
-		target: to: "exit", //to should be set to exit
+		target: "exit" //to should be set to exit
          }
 ```
      
