@@ -12,7 +12,7 @@ Allows an entity property to be expanded.
 
 ```javascript
 var totalEval = function (dataWrapper, reconciledState) {
-	// only perform calculation if we have a data wrapper and the state is uncommitted
+	// only perform calculation if we have a data wrapper and state is uncommitted
 	if (!dataWrapper || reconciledState !== 2) return;
 
 	// get existing total for the report
