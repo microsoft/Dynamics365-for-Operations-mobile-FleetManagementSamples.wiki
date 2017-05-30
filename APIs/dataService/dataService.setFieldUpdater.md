@@ -1,4 +1,4 @@
-Updates an eitty's field value.
+Updates an entity's field value.
 
 #### arguments
 
